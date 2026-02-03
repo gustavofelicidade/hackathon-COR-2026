@@ -1,0 +1,14 @@
+pandas
+numpy
+fastparquet
+haversine
+geopandas
+shapely
+seaborn
+pyarrow
+streamlit
+google
+google-cloud
+google-cloud-bigquery
+google-cloud-storage
+holidays
