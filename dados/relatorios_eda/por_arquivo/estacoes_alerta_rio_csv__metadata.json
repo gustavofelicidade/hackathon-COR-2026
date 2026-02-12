@@ -1,0 +1,13 @@
+{
+  "arquivo": "Estacoes_Alerta_Rio.csv",
+  "linhas_analisadas": 33,
+  "colunas": 6,
+  "duplicatas_linha": 0,
+  "delimitador": ",",
+  "amostragem_aplicada": false,
+  "challenge_ii_score": 2,
+  "challenge_ii_fit": "fraco",
+  "challenge_iii_score": 2,
+  "challenge_iii_fit": "fraco",
+  "tags_detected": "spatial"
+}

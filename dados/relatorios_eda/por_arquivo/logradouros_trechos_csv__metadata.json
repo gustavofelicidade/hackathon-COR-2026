@@ -1,0 +1,13 @@
+{
+  "arquivo": "Logradouros_trechos.csv",
+  "linhas_analisadas": 132112,
+  "colunas": 23,
+  "duplicatas_linha": 0,
+  "delimitador": ",",
+  "amostragem_aplicada": false,
+  "challenge_ii_score": 6,
+  "challenge_ii_fit": "moderado",
+  "challenge_iii_score": 6,
+  "challenge_iii_fit": "moderado",
+  "tags_detected": "impact|spatial|temporal"
+}

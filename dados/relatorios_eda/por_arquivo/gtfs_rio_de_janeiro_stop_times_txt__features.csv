@@ -1,0 +1,9 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+trip_id,categorical,0,0.0,4056,0.016224,11,alta,transport,Join GTFS: trips.txt <-> stop_times.txt <-> frequencies.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join,2a29106d-00cd-4b7d-98c7-6315c67b... (157); 2fd3c5f5-1543-4086-b428-dd489700... (157); 2623b402-da73-425f-b144-7ecdb7f2... (154),,,,,,,
+stop_sequence,numeric,0,0.0,158,0.000632,10,media,transport,,baixo missing | tipo numeric | sinal operacional de transporte,0 (4052); 4 (4047); 5 (4040),0.0,15.0,32.0,52.0,157.0,,
+shape_dist_traveled,numeric,0,0.0,44826,0.179304,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,0.0 (4014); 274.27 (64); 16588.84 (55),0.0,5527.4,11992.94,20545.64,80252.83,,
+arrival_time,gtfs_time,0,0.0,24309,0.097236,9,media,temporal,,baixo missing | tipo gtfs_time | sinal temporal,00:00:00 (3697); 00:05:34 (94); 00:04:42 (93),,,,,,00:00:00,21:01:44
+departure_time,gtfs_time,0,0.0,24309,0.097236,9,media,temporal,,baixo missing | tipo gtfs_time | sinal temporal,00:00:00 (3697); 00:05:34 (94); 00:04:42 (93),,,,,,00:00:00,21:01:44
+stop_id,text,0,0.0,7019,0.028076,9,media,transport,Join GTFS/paradas: stops.txt <-> stop_times.txt <-> Paradas.csv,baixo missing | sinal operacional de transporte | boa candidata a chave de join,1005O00030S0 (366); 1008O00022S0 (353); 2032O00028C0 (352),,,,,,,
+timepoint,numeric,0,0.0,1,4e-06,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,0 (250000),0.0,0.0,0.0,0.0,0.0,,
+stop_headsign,categorical,248784,99.514,9,3.6e-05,2,baixa,transport,,missing muito alto | sinal operacional de transporte | pouca variacao informacional,Terminal Sulacap (446); Bangu (385); Campo Grande (103),,,,,,,

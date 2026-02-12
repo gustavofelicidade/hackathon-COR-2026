@@ -1,0 +1,13 @@
+{
+  "arquivo": "Hidrografia.csv",
+  "linhas_analisadas": 3663,
+  "colunas": 17,
+  "duplicatas_linha": 0,
+  "delimitador": ",",
+  "amostragem_aplicada": false,
+  "challenge_ii_score": 5,
+  "challenge_ii_fit": "moderado",
+  "challenge_iii_score": 7,
+  "challenge_iii_fit": "moderado",
+  "tags_detected": "spatial|temporal|weather"
+}

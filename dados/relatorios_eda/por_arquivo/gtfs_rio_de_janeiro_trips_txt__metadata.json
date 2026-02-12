@@ -1,0 +1,13 @@
+{
+  "arquivo": "gtfs_rio-de-janeiro/trips.txt",
+  "linhas_analisadas": 16833,
+  "colunas": 7,
+  "duplicatas_linha": 0,
+  "delimitador": ",",
+  "amostragem_aplicada": false,
+  "challenge_ii_score": 5,
+  "challenge_ii_fit": "moderado",
+  "challenge_iii_score": 3,
+  "challenge_iii_fit": "fraco",
+  "tags_detected": "spatial|transport"
+}

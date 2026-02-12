@@ -1,0 +1,10 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+agency_id,numeric,0,0.0,5,0.01006,12,alta,transport,Join GTFS: agency.txt <-> routes.txt,baixo missing | tipo numeric | sinal operacional de transporte | boa candidata a chave de join,22003 (149); 22005 (140); 22004 (105),20001.0,22003.0,22003.0,22005.0,22005.0,,
+route_id,text,0,0.0,497,1.0,10,media,transport,Join GTFS: routes.txt <-> trips.txt <-> fare_rules.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join | chave quase unica para ligacao entre bases,O0636AAA0A (1); O0987AAA0A (1); O0921AAA0A (1),,,,,,,
+route_type,numeric,0,0.0,3,0.006036,10,media,transport,,baixo missing | tipo numeric | sinal operacional de transporte,700 (435); 702 (32); 200 (30),200.0,700.0,700.0,700.0,702.0,,
+route_color,categorical,0,0.0,13,0.026157,9,media,transport,,baixo missing | sinal operacional de transporte,79D600 (145); D22630 (124); 279EE8 (97),,,,,,,
+route_text_color,categorical,0,0.0,3,0.006036,9,media,transport,,baixo missing | sinal operacional de transporte,ffffff (264); 000000 (228); FFFFFF (5),,,,,,,
+route_long_name,text,0,0.0,350,0.704225,7,media,transport,,baixo missing | sinal operacional de transporte,Pavuna - Passeio (6); Bangu - Candelária (5); Marechal Hermes - Castelo (4),,,,,,,
+route_short_name,text,0,0.0,497,1.0,5,baixa,transport,,baixo missing | sinal operacional de transporte | cardinalidade muito alta,636 (1); 987 (1); 921 (1),,,,,,,
+route_desc,text,374,75.252,93,0.187123,4,baixa,transport,,sinal operacional de transporte,Expresso (16); Parador (15); 2613 (2),,,,,,,
+fare_id,categorical,464,93.36,2,0.004024,1,baixa,,,missing muito alto | boa candidata a chave de join,BRT (32); BRT_Exec (1),,,,,,,

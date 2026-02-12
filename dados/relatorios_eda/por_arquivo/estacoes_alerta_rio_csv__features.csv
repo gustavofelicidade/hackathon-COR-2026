@@ -1,0 +1,7 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+X,numeric,0,0.0,33,1.0,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,685850.7276 (1); 676972.6321 (1); 659815.8141 (1),632068.0565,663487.1343,674261.4506,682075.3585,687966.0055,,
+Y,numeric,0,0.0,33,1.0,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,7461914.1524 (1); 7472666.2032 (1); 7454522.9516 (1),7450222.8486,7458391.7986,7462911.517,7467461.0294,7475507.9457,,
+cod,numeric,0,0.0,33,1.0,8,media,,Possivel chave de codificacao (validar dicionario),baixo missing | tipo numeric | boa candidata a chave de join,31 (1); 9 (1); 30 (1),1.0,9.0,17.0,25.0,33.0,,
+endereço,categorical,0,0.0,32,0.969697,8,media,spatial,,baixo missing | sinal espacial,"Largo da Penha, 19 (2); Rua Cardoso Junior, 479 (1); Rua Orestes Barbosa, 229 (1)",,,,,,,
+objectid_1,numeric,0,0.0,33,1.0,6,baixa,,,baixo missing | tipo numeric,34 (1); 51 (1); 65 (1),34.0,42.0,50.0,58.0,66.0,,
+est,categorical,0,0.0,33,1.0,5,baixa,,Join estacoes de chuva (Alerta Rio),baixo missing,Laranjeiras (1); Penha (1); Recreio dos Bandeirantes (1),,,,,,,

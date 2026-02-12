@@ -1,0 +1,13 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+direcao,numeric,0,0.0,2,0.002022,10,media,transport,,baixo missing | tipo numeric | sinal operacional de transporte,0 (521); 1 (468),0.0,0.0,0.0,1.0,1.0,,
+fid,numeric,0,0.0,989,1.0,9,media,,,baixo missing | tipo numeric | boa candidata a chave de join | chave quase unica para ligacao entre bases,1 (1); 651 (1); 653 (1),1.0,248.0,495.0,742.0,989.0,,
+shape_id,text,0,0.0,989,1.0,9,media,spatial,Join GTFS/linhas: shapes.txt <-> trips.txt <-> itinerarios,baixo missing | sinal espacial | boa candidata a chave de join | chave quase unica para ligacao entre bases,01gk (1); lfir (1); lfjt (1),,,,,,,
+SHAPE__Length,numeric,0,0.0,979,0.989889,7,media,spatial,,baixo missing | tipo numeric | sinal espacial | cardinalidade muito alta,11618.4069986341 (2); 38692.5696826267 (2); 15211.4942310377 (2),2669.78772429738,16639.4071742615,23955.2759538215,31278.0544946353,80242.7983528693,,
+servico,text,0,0.0,511,0.516684,7,media,transport,,baixo missing | sinal operacional de transporte,2338 (5); 2335 (5); 22 (4),,,,,,,
+extensao,numeric,0,0.0,956,0.966633,6,baixa,,,baixo missing | tipo numeric,6177 (3); 29669 (2); 15211 (2),2669.0,16639.0,23955.0,31278.0,80242.0,,
+destino,categorical,0,0.0,197,0.199191,5,baixa,,,baixo missing,Castelo (49); Candelária (45); Terminal Alvorada (37),,,,,,,
+consorcio,categorical,0,0.0,5,0.005056,5,baixa,,,baixo missing,Internorte (294); Santa Cruz (273); Transcarioca (200),,,,,,,
+tipo_rota,categorical,0,0.0,3,0.003033,5,baixa,,,baixo missing,regular (842); brt (80); frescao (67),,,,,,,
+data_inicio,numeric,989,100.0,0,0.0,-3,baixa,temporal,,missing muito alto | tipo numeric | sinal temporal | sem variacao,,,,,,,,
+descricao_desvio,numeric,989,100.0,0,0.0,-3,baixa,impact,,missing muito alto | tipo numeric | possivel variavel de impacto | sem variacao,,,,,,,,
+data_fim,numeric,989,100.0,0,0.0,-3,baixa,temporal,,missing muito alto | tipo numeric | sinal temporal | sem variacao,,,,,,,,

@@ -1,0 +1,6 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+shape_dist_traveled,numeric,0,0.0,328438,0.906133,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,0.0 (968); 1.02 (126); 1.11 (47),0.0,5778.11,12415.13,21301.97,80252.83,,
+shape_pt_lon,numeric,0,0.0,39081,0.107821,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,-43.20979 (251); -43.24082 (156); -43.36549 (156),-43.72253,-43.41404,-43.31984,-43.23707,-43.16007,,
+shape_pt_lat,numeric,0,0.0,27604,0.076157,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,-22.91075 (244); -22.91069 (180); -22.9101 (174),-23.06674,-22.95086,-22.90586,-22.87134,-22.78441,,
+shape_pt_sequence,numeric,0,0.0,1046,0.002886,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,1 (968); 26 (968); 28 (968),1.0,94.0,193.0,318.0,1046.0,,
+shape_id,categorical,0,0.0,968,0.002671,9,media,spatial,Join GTFS/linhas: shapes.txt <-> trips.txt <-> itinerarios,baixo missing | sinal espacial | boa candidata a chave de join | pouca variacao informacional,w918 (1046); kotz (1038); yszc (1011),,,,,,,

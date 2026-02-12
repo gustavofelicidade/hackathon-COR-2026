@@ -1,0 +1,4 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+route_id,text,0,0.0,494,1.0,10,media,transport,Join GTFS: routes.txt <-> trips.txt <-> fare_rules.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join | chave quase unica para ligacao entre bases,O0636AAA0A (1); O0328AAN0A (1); O0847AAA0A (1),,,,,,,
+fare_id,categorical,0,0.0,13,0.026316,7,media,,,baixo missing | boa candidata a chave de join,BUC_IN (145); BUC_SC (123); BUC_TC (96),,,,,,,
+agency_id,categorical,465,94.13,4,0.008097,5,baixa,transport,Join GTFS: agency.txt <-> routes.txt,missing muito alto | sinal operacional de transporte | boa candidata a chave de join,SC (16); TC (6); IN (4),,,,,,,

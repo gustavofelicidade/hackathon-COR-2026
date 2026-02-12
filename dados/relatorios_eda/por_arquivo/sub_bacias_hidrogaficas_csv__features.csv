@@ -1,0 +1,9 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+shape_Length,numeric,0,0.0,55,1.0,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,49512.9200907567 (1); 30484.5920356362 (1); 15454.2854871233 (1),941.466102271352,8494.69698608362,15812.7539488625,28282.100815915503,68460.3539563786,,
+shape_Area,numeric,0,0.0,55,1.0,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,8615465.3471094 (1); 33124767.2195007 (1); 10480903.3258653 (1),43680.3212173466,1700110.9465902601,7984841.97367731,26899361.8056756,143662345.318837,,
+objectid,numeric,0,0.0,55,1.0,8,media,,,baixo missing | tipo numeric | boa candidata a chave de join,1 (1); 42 (1); 31 (1),1.0,14.5,28.0,41.5,55.0,,
+shi_cd,numeric,0,0.0,55,1.0,6,baixa,,,baixo missing | tipo numeric,1 (1); 47 (1); 35 (1),1.0,17.5,31.0,44.5,152.0,,
+shi_ar,numeric,0,0.0,55,1.0,6,baixa,,,baixo missing | tipo numeric,861.5442 (1); 3849.9996 (1); 1048.0875 (1),4.3691,170.02025,798.5092,2689.9474,14366.2881,,
+shi_nm_macro,categorical,0,0.0,6,0.109091,5,baixa,,,baixo missing,Lagoas Oceânicas (19); Sistemas Insulares da Baía de Gu... (13); Baía de Guanabara (11),,,,,,,
+shi_nm,categorical,4,7.273,51,0.927273,5,baixa,,,baixo missing,Ilha de Paquetá (1); Sub bacia dos Rios Acari/Pavuna/... (1); Micro bacia da Praia Vermelha (1),,,,,,,
+shi_version,numeric,0,0.0,1,0.018182,0,baixa,,,baixo missing | tipo numeric | sem variacao,1 (55),1.0,1.0,1.0,1.0,1.0,,

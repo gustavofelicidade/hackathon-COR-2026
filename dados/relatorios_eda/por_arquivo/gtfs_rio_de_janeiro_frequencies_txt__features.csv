@@ -1,0 +1,6 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+trip_id,text,0,0.0,16725,1.0,10,media,transport,Join GTFS: trips.txt <-> stop_times.txt <-> frequencies.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join | chave quase unica para ligacao entre bases,dc177d2c-6c15-410b-9158-5ed7e7a0... (1); 5c9112e7-aaac-4efb-b23f-26d3fa00... (1); 3f03513b-326b-49a3-bc59-56027a5d... (1),,,,,,,
+end_time,gtfs_time,0,0.0,1185,0.070852,9,media,temporal,,baixo missing | tipo gtfs_time | sinal temporal,06:00:00 (868); 18:00:00 (721); 09:00:00 (686),,,,,,01:00:00,29:00:00
+start_time,gtfs_time,0,0.0,1081,0.064634,9,media,temporal,,baixo missing | tipo gtfs_time | sinal temporal,05:00:00 (1141); 06:00:00 (1020); 04:00:00 (846),,,,,,00:00:00,28:40:00
+headway_secs,numeric,0,0.0,121,0.007235,9,media,temporal,,baixo missing | tipo numeric | sinal temporal,1800 (3495); 3600 (3425); 1200 (2293),60.0,900.0,1320.0,1860.0,10800.0,,
+exact_times,numeric,0,0.0,1,6e-05,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,0 (16725),0.0,0.0,0.0,0.0,0.0,,

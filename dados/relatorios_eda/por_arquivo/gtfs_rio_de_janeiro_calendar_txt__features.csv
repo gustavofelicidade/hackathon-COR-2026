@@ -1,0 +1,11 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+service_id,categorical,0,0.0,3,1.0,11,alta,transport,Join GTFS: calendar.txt <-> calendar_dates.txt <-> trips.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join,D_REG (1); S_REG (1); U_REG (1),,,,,,,
+monday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+tuesday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+wednesday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+thursday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+friday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+saturday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+sunday,numeric,0,0.0,2,0.666667,6,baixa,,,baixo missing | tipo numeric,0 (2); 1 (1),0.0,0.0,0.0,0.5,1.0,,
+start_date,numeric,0,0.0,1,0.333333,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,20221231 (3),20221231.0,20221231.0,20221231.0,20221231.0,20221231.0,,
+end_date,numeric,0,0.0,1,0.333333,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,20271231 (3),20271231.0,20271231.0,20271231.0,20271231.0,20271231.0,,

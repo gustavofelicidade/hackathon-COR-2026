@@ -1,0 +1,6 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+agency_id,numeric,0,0.0,5,1.0,12,alta,transport,Join GTFS: agency.txt <-> routes.txt,baixo missing | tipo numeric | sinal operacional de transporte | boa candidata a chave de join,22003 (1); 22002 (1); 22005 (1),20001.0,22002.0,22003.0,22004.0,22005.0,,
+agency_name,categorical,0,0.0,5,1.0,9,media,transport,,baixo missing | sinal operacional de transporte,Internorte (1); Intersul (1); Santa Cruz (1),,,,,,,
+agency_url,categorical,0,0.0,2,0.4,9,media,transport,,baixo missing | sinal operacional de transporte,http://www.rioonibus.com/ (4); http://www.mobi-rio.rio.br/ (1),,,,,,,
+agency_timezone,categorical,0,0.0,1,0.2,6,baixa,temporal|transport,,baixo missing | sinal temporal | sinal operacional de transporte | sem variacao,America/Sao_Paulo (5),,,,,,,
+agency_lang,categorical,0,0.0,1,0.2,3,baixa,transport,,baixo missing | sinal operacional de transporte | sem variacao,pt (5),,,,,,,

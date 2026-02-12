@@ -1,0 +1,4 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+service_id,categorical,0,0.0,2,0.066667,11,alta,transport,Join GTFS: calendar.txt <-> calendar_dates.txt <-> trips.txt,baixo missing | sinal operacional de transporte | boa candidata a chave de join,D_REG (15); U_REG (15),,,,,,,
+date,numeric,0,0.0,15,0.5,9,media,temporal,,baixo missing | tipo numeric | sinal temporal,20261225 (2); 20260423 (2); 20260421 (2),20260120.0,20260407.5,20260604.0,20261115.5,20271115.0,,
+exception_type,numeric,0,0.0,2,0.066667,6,baixa,,,baixo missing | tipo numeric,1 (15); 2 (15),1.0,1.0,1.5,2.0,2.0,,

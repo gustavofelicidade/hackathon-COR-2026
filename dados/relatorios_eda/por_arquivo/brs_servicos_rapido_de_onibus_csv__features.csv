@@ -1,0 +1,17 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+nº_faixas,numeric,0,0.0,3,0.12,10,media,transport,,baixo missing | tipo numeric | sinal operacional de transporte,1 (18); 2 (5); 1/2 (2),1.0,1.0,1.0,1.0,2.0,,
+SHAPE__Length,numeric,0,0.0,25,1.0,9,media,spatial,,baixo missing | tipo numeric | sinal espacial,3372.85275640952 (1); 4111.8254032309 (1); 2446.80945574945 (1),377.958142253163,1500.68343877105,2936.21516320501,3372.85275640952,5706.01517156282,,
+início_op,datetime,0,0.0,22,0.88,9,media,temporal,,baixo missing | tipo datetime | sinal temporal,20/8/2011 (2); 6/3/2012 (2); 17/4/2012 (2),,,,,,2011-03-01 00:00:00,2022-12-13 00:00:00
+fid,numeric,0,0.0,25,1.0,8,media,,,baixo missing | tipo numeric | boa candidata a chave de join,1 (1); 14 (1); 24 (1),1.0,7.0,13.0,19.0,25.0,,
+id,numeric,0,0.0,25,1.0,8,media,,,baixo missing | tipo numeric | boa candidata a chave de join,1 (1); 14 (1); 25 (1),1.0,7.0,13.0,19.0,25.0,,
+fim,categorical,0,0.0,21,0.84,8,media,temporal,,baixo missing | sinal temporal,Av. Rio Branco (4); Av. Graça Aranha (2); Rua Souza Dantas (1),,,,,,,
+início,categorical,0,0.0,20,0.8,8,media,temporal,,baixo missing | sinal temporal,Viaduto dos Fuzileiros / Viaduto... (4); Av. Presidente Vargas (2); Praça Tiradentes (2),,,,,,,
+data_da_po,categorical,2,8.0,20,0.8,8,media,temporal,,baixo missing | sinal temporal,2012/03/01 00:00:00+00 (2); 2012/04/12 00:00:00+00 (2); 2011/08/17 00:00:00+00 (2),,,,,,,
+data_de_pu,categorical,3,12.0,19,0.76,7,media,temporal,,missing moderado | sinal temporal,2012/03/02 00:00:00+00 (2); 2012/04/13 00:00:00+00 (2); 2011/08/18 00:00:00+00 (2),,,,,,,
+ext__km_,numeric,0,0.0,25,1.0,6,baixa,,,baixo missing | tipo numeric,3.37285276 (1); 4.1118254 (1); 2.44680946 (1),0.37795814,1.50068344,2.93621516,3.37285276,5.70601517,,
+ap,numeric,0,0.0,5,0.2,6,baixa,,Join espacial por Area de Planejamento,baixo missing | tipo numeric,1.1 (9); 2.1 (8); 3.2 (3),1.1,1.1,2.1,2.1500000000000004,3.2,,
+portaria_s,numeric,2,8.0,21,0.84,6,baixa,,,baixo missing | tipo numeric,11.397 (2); 11.895 (2); 6.713 (1),1.56,5.3495,10.758,20.07125,767.0,,
+vias,categorical,0,0.0,25,1.0,5,baixa,,,baixo missing,Av. Nossa Senhora de Copacabana (1); Hadock Lobo à Almirante Barroso (1); Rua São Francisco Xavier (1),,,,,,,
+name,categorical,0,0.0,25,1.0,5,baixa,,,baixo missing,Nossa Senhora de Copacabana (1); Tijuca-Centro (1); São Francisco Xavier (1),,,,,,,
+corredor,categorical,0,0.0,24,0.96,5,baixa,,,baixo missing,Centro IV (2); Copacabana I (1); Tijuca / Centro (1),,,,,,,
+fid_,numeric,0,0.0,1,0.04,0,baixa,,,baixo missing | tipo numeric | sem variacao,0 (25),0.0,0.0,0.0,0.0,0.0,,

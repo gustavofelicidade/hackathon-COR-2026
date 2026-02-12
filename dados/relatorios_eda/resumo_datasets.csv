@@ -1,0 +1,20 @@
+dataset,rows_analyzed,columns,sampled,delimiter,duplicate_rows,challenge_ii_score,challenge_ii_fit,challenge_iii_score,challenge_iii_fit,high_priority_features,medium_priority_features,tags_detected
+Itinerarios_onibus_Regulares.csv,989,12,False,",",0,9,forte,7,moderado,0,5,impact|spatial|temporal|transport
+gtfs_rio-de-janeiro/stops.txt,7683,13,False,",",0,7,moderado,5,moderado,2,2,spatial|temporal|transport
+gtfs_rio-de-janeiro/stop_times.txt,250000,8,True,",",0,7,moderado,5,moderado,1,5,spatial|temporal|transport
+BRS_(Servicos rapido de onibus).csv,25,16,False,",",0,7,moderado,5,moderado,0,9,spatial|temporal|transport
+Paradas.csv,7679,14,False,",",0,7,moderado,5,moderado,0,5,spatial|temporal|transport
+Logradouros_trechos.csv,132112,23,False,",",0,6,moderado,6,moderado,2,6,impact|spatial|temporal
+Hidrografia.csv,3663,17,False,",",0,5,moderado,7,moderado,3,5,spatial|temporal|weather
+gtfs_rio-de-janeiro/trips.txt,16833,7,False,",",0,5,moderado,3,fraco,2,5,spatial|transport
+gtfs_rio-de-janeiro/agency.txt,5,5,False,",",0,5,moderado,3,fraco,1,2,temporal|transport
+gtfs_rio-de-janeiro/calendar.txt,3,10,False,",",0,5,moderado,3,fraco,1,0,temporal|transport
+gtfs_rio-de-janeiro/calendar_dates.txt,30,3,False,",",0,5,moderado,3,fraco,1,1,temporal|transport
+gtfs_rio-de-janeiro/frequencies.txt,16725,5,False,",",0,5,moderado,3,fraco,0,4,temporal|transport
+gtfs_rio-de-janeiro/fare_attributes.txt,13,7,False,",",0,3,fraco,1,fraco,1,1,transport
+gtfs_rio-de-janeiro/routes.txt,497,9,False,",",0,3,fraco,1,fraco,1,5,transport
+gtfs_rio-de-janeiro/fare_rules.txt,494,3,False,",",0,3,fraco,1,fraco,0,2,transport
+Estacoes_Alerta_Rio.csv,33,6,False,",",0,2,fraco,2,fraco,0,4,spatial
+Sub_Bacias_Hidrogaficas.csv,55,8,False,",",0,2,fraco,2,fraco,0,3,spatial
+gtfs_rio-de-janeiro/feed_info.txt,1,10,False,",",0,2,fraco,2,fraco,0,0,temporal
+gtfs_rio-de-janeiro/shapes.txt,362461,5,False,",",0,2,fraco,2,fraco,0,5,spatial

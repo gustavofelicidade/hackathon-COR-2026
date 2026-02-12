@@ -1,0 +1,990 @@
+﻿fid,extensao,data_inicio,consorcio,descricao_desvio,data_fim,tipo_rota,shape_id,direcao,destino,servico,SHAPE__Length
+1,8502,,Santa Cruz,,,regular,01gk,1,Jardim Bangu,819,8502.54740146683
+2,12150,,Intersul,,,regular,01o6,0,Central do Brasil,010,12150.887594928
+3,29403,,Internorte,,,regular,01vm,0,Copacabana,SN457,29403.611995876
+4,25967,,Santa Cruz,,,regular,040z,1,Terminal Campo Grande,857,25967.9521245342
+5,32495,,MOBI-Rio,,,brt,05z4,1,Santa Eugênia,14,32495.7945453333
+6,10980,,Santa Cruz,,,regular,087b,0,Terminal Curral Falso,807,10980.2658185709
+7,20595,,Intersul,,,regular,0bhr,0,Leblon,476,20595.1397267419
+8,30677,,Santa Cruz,,,regular,0cs8,1,Campo Grande,SN731,30677.6808768749
+9,35725,,Santa Cruz,,,regular,0dno,0,Terminal Deodoro,853,35725.2178874139
+10,23578,,Transcarioca,,,regular,0dz6,1,Merck,636,23578.4235372998
+11,19648,,Internorte,,,regular,0ecz,1,Terminal Madureira,LECD118,19648.3633136983
+12,15590,,Transcarioca,,,regular,0f7c,0,Terminal Tanque,610,15590.0065561659
+13,31756,,Internorte,,,regular,0fkb,0,General Osório,486,31756.1771202456
+14,27348,,Internorte,,,regular,0mar,0,Méier,SVA685,27348.0823185103
+15,30403,,Intersul,,,regular,0os2,0,Jardim de Alah,444,30403.1079802178
+16,14254,,Transcarioca,,,regular,0piv,0,Jardim Oceânico,805,14254.7033335701
+17,39214,,Internorte,,,regular,0psm,1,Pavuna,SR384,39214.4306663645
+18,76697,,Santa Cruz,,,frescao,0qyy,0,Castelo,2338,76697.6729742462
+19,25277,,Intersul,,,regular,0snx,0,Leblon,415,25277.1033854144
+20,20663,,Transcarioca,,,regular,0tap,1,Cascadura,607,20663.8008778201
+21,36760,,Santa Cruz,,,regular,0v09,0,Bonsucesso,918,36760.8999125831
+22,31020,,Santa Cruz,,,regular,0xz6,0,Penha,926,31020.99711352
+23,12325,,Intersul,,,regular,0z1a,1,Largo do Machado,585,12325.89669381
+24,21811,,Internorte,,,regular,0zxr,1,Pavuna,SN919,21811.4998076842
+25,36646,,Santa Cruz,,,regular,10f900a8-7a30-43b5-a2a3-bde69060e1be,1,Jardim Violeta,918,36646.1577604217
+26,12308,,Intersul,,,regular,11cs,0,Copacabana,463,12308.0640458131
+27,38097,,Transcarioca,,,regular,1669,0,Recreio dos Bandeirantes,SP315,38097.7956053304
+28,28980,,Santa Cruz,,,regular,18ex,1,Terminal Campo Grande,786,28980.456371626
+29,26351,,Intersul,,,regular,1bx4,0,Circular,583,26351.2486675371
+30,17901,,Intersul,,,regular,1gob,0,Candelária,275,17901.2069747093
+31,44313,,Santa Cruz,,,regular,1gvc,0,Candelária,393,44313.4682488095
+32,75873,,Santa Cruz,,,frescao,1h0q,1,Santa Cruz,2335,75873.5146238568
+33,9620,,Santa Cruz,,,regular,1hbz,0,Terminal Campo Grande,848,9620.03220397206
+34,38445,,Internorte,,,regular,1kei,1,Mariópolis,624,38445.1662056847
+35,15567,,Internorte,,,regular,1kyc,1,Metrô Pavuna,779,15567.3875615041
+36,21282,,Intersul,,,regular,1lr2,0,Leme,472,21282.0189343839
+37,11983,,Intersul,,,regular,1mgq,1,São Cristóvão,463,11983.8301663014
+38,24552,,Transcarioca,,,regular,1oge,1,Terminal Alvorada,645,24552.9623188974
+39,31158,,Transcarioca,,,regular,1pky,1,Curicica,390,31158.6000153326
+40,46718,,Santa Cruz,,,regular,1t8g,1,Santa Cruz,753,46718.4647996498
+41,4951,,Intersul,,,regular,1u7u,1,Silvestre,507,4951.96543365079
+42,37512,,Transcarioca,,,regular,1v5q,0,Candelária,348,37512.6207231123
+43,24550,,Santa Cruz,,,regular,1wc6,1,Campo Grande,798,24550.1234862769
+44,66578,,Santa Cruz,,,frescao,1yig,1,Jardim 7 de Abril,2307,66578.8238100361
+45,30073,,Internorte,,,regular,1zaw,1,Rocha Miranda,277,30073.7846767949
+46,12227,,Internorte,,,regular,1zgs,1,Bancários,SP329,12227.1310985246
+47,28500,,Santa Cruz,,,regular,20499ff4-30d6-456b-9bd8-22499cef7898,0,Cascadura,786,28500.692746473
+48,12247,,Intersul,,,regular,2114,1,Silvestre,SN007,12247.0357650384
+49,26319,,Internorte,,,regular,23wj,0,Castelo,321,26319.6112263822
+50,13288,,Santa Cruz,,,regular,23xf,0,Campo Grande,826,13288.2530898074
+51,32591,,Santa Cruz,,,regular,24807403-078d-4c2f-b592-d01ab51a9f49,0,Terminal Deodoro,883,32591.7754860956
+52,32769,,Santa Cruz,,,regular,28lk,1,Santíssimo,737,32769.0120347313
+53,23025,,Santa Cruz,,,regular,2auo,1,Largo do Mendanha,765,23025.7644535116
+54,19432,,Transcarioca,,,regular,2b6ffe66-22fc-4b50-bfd4-171911adedf9,0,Barra da Tijuca,878,19432.5593457946
+55,25600,,Internorte,,,regular,2bjt,0,Méier,669,25600.1530034234
+56,9957,,Internorte,,,regular,2bk6,0,Vista Alegre,951,9957.69251667842
+57,19213,,Internorte,,,regular,2bl8,0,Terminal Gentileza,SV606,19213.929383031
+58,16336,,Internorte,,,regular,2cls,1,Camarista Méier,247,16336.1418831409
+59,51332,,Santa Cruz,,,frescao,2cxi,1,Santa Cruz,2802,51332.3025587134
+60,17403,,Internorte,,,regular,2dzj,0,Passeio,247,17403.2127251428
+61,33487,,Transcarioca,,,regular,2eh0,1,Cidade de Deus,558,33487.8408342537
+62,51739,,Transcarioca,,,regular,2fo3,0,Terminal Alvorada,957,51739.3330125995
+63,65821,,Santa Cruz,,,frescao,2hap,0,Carioca,2307,65821.5844942721
+64,29800,,Internorte,,,regular,2kyb,0,Rio Comprido,711,29800.0154478364
+65,18669,,MOBI-Rio,,,brt,2prh,1,Pingo D'Água,28,18669.7730902559
+66,34462,,Internorte,,,regular,2q3o,1,Bananal,634,34462.3311847627
+67,21583,,Internorte,,,regular,2s0c,1,Água Santa,238,21583.9636596331
+68,19949,,Internorte,,,regular,2so3,1,Marechal Hermes,650,19949.2930695386
+69,23989,,Transcarioca,,,regular,2ubr,0,Marechal Hermes,785,23989.0214602302
+70,19993,,Intersul,,,regular,2xcp,0,Gávea,410,19993.8935126777
+71,33623,,Santa Cruz,,,regular,34402958-de24-498e-b913-3f70f5311747,1,Realengo,383,33623.4698394654
+72,37398,,Transcarioca,,,regular,35a8,0,Copacabana,558,37398.3118375884
+73,33052,,Transcarioca,,,regular,35bu,1,Curicica,380,33052.0482840998
+74,29606,,Internorte,,,regular,36rt,1,Pavuna,LECD115,29606.9680370339
+75,26192,,Santa Cruz,,,regular,39c58c88-de37-45d8-9d68-8214aa8ede64,1,Sepetiba,884,26192.4345686294
+76,24724,,MOBI-Rio,,,brt,39wo,0,Terminal Alvorada,52,24724.9612590946
+77,22218,,Transcarioca,,,regular,39yj,0,Recreio dos Bandeirantes,954,22218.6734612551
+78,7664,,Santa Cruz,,,regular,3c5abdb6-dfca-4983-92bd-86aacca19055,1,Rio da Prata,846,7664.90608861134
+79,10655,,MOBI-Rio,,,brt,3ets,1,Bangu,68,10655.3946327799
+80,25443,,Intersul,,,regular,3f1i,1,Usina,SN415,25443.3224471623
+81,30694,,Transcarioca,,,regular,3i7l,1,Terminal Gentileza,301,30694.481621627
+82,49494,,Transcarioca,,,regular,3iew,0,Castelo,361,49494.8029752459
+83,30270,,Transcarioca,,,regular,3jos,0,Candelária,SP343,30270.2191136364
+84,28630,,Transcarioca,,,regular,3lx5,0,Terminal Alvorada,301,28630.6799494649
+85,17621,,Internorte,,,regular,3oh2,1,Engenho de Dentro,606,17621.6264285553
+86,10465,,Santa Cruz,,,regular,3q7m,1,Jabour,SP803,10465.1542838104
+87,17432,,Intersul,,,regular,3tih,0,Castelo,157,17432.9879844212
+88,19548,,Internorte,,,regular,3tti,0,Fundão,SP485,19548.8289955389
+89,32283,,Santa Cruz,,,regular,3x18,1,Barra de Guaratiba,SN867,32283.6269411797
+90,23392,,Internorte,,,regular,3yp7,1,Irajá,SN685,23392.8215028472
+91,6085,,Transcarioca,,,regular,40537037-ecb8-4834-b47f-278af08fadd1,0,Terminal Taquara,831,6085.7019954065
+92,21713,,Internorte,,,regular,41i6,1,Engenho de Dentro,SV606,21713.8604196198
+93,21583,,Internorte,,,regular,42ke,1,Água Santa,SN238,21583.6078661259
+94,37825,,Internorte,,,regular,42sa,1,Pavuna,399,37825.2693041691
+95,11914,,Intersul,,,regular,446r,0,Copacabana,163,11914.5098950778
+96,26839,,Transcarioca,,,regular,4519964d-83d0-43bf-9da3-c1eb6cfcd2bb,1,Terminal Taquara,810,26839.2892450339
+97,69916,,Santa Cruz,,,regular,47f1,0,Candelária,388,69916.3238737797
+98,16218,,Internorte,,,regular,485l,1,Lins de Vasconcelos,232,16218.8451105653
+99,13031,,Santa Cruz,,,regular,48cd2670-4edc-4a89-ae2b-f4bdd7f11d99,0,Circular,821,13031.5464063616
+100,33097,,Santa Cruz,,,regular,49ff21ac-2dab-4583-81ff-337fafcab12c,1,Terminal Mato Alto,883,33097.9310948888
+101,21406,,Internorte,,,regular,49n7,1,Cordovil,335,21406.9523586867
+102,17724,,Internorte,,,regular,4b80,1,Madureira,LECD117,17724.6349856111
+103,13947,,MOBI-Rio,,,brt,4bir,1,Terminal Centro Olímpico,50,13947.6328127148
+104,27893,,Internorte,,,regular,4c0e,1,Marechal Hermes,638,27893.9454741141
+105,14033,,Santa Cruz,,,regular,4cwq,1,Urucânia,868,14033.7644361175
+106,30735,,Internorte,,,regular,4dox,0,Penha,SV483,30735.9803056403
+107,22819,,Intersul,,,regular,4e7e,1,Grajaú,422,22819.0106387341
+108,28477,,MOBI-Rio,,,brt,4fxk,0,Terminal Alvorada,46,28477.1659698225
+109,12173,,Intersul,,,regular,4gap,1,Central,107,12173.1695154755
+110,75980,,Santa Cruz,,,frescao,4goj,1,Santa Cruz,2335,75980.5451599475
+111,30179,,Internorte,,,regular,4hvc,1,Madureira,SN355,30179.98135197
+112,33623,,Santa Cruz,,,regular,4idt,1,Realengo,SN383,33623.1916099088
+113,6532,,Santa Cruz,,,regular,4k6g,1,Terminal Campo Grande,837,6532.70426936008
+114,36907,,Transcarioca,,,regular,4laz,1,Riocentro,368,36907.3493222846
+115,19716,,Internorte,,,regular,4olt,0,Candelária,SN312,19716.1528597931
+116,54309,,Santa Cruz,,,frescao,4os2,0,Barra da Tijuca,2802,54309.4797330371
+117,16949,,Intersul,,,regular,4rlb,0,Lido,473,16949.7754701768
+118,21265,,Internorte,,,regular,4rq4,0,Saens Peña,630,21265.7460913112
+119,48427,,Transcarioca,,,regular,4rzh,1,Central,315,48427.1644943009
+120,38692,,MOBI-Rio,,,brt,4s1f,1,Santa Cruz,11,38692.5696826267
+121,40861,,Santa Cruz,,,regular,4th2,0,Circular,852,40861.4886514933
+122,20412,,Internorte,,,regular,4w0k,1,Engenho da Rainha,292,20412.3879206067
+123,19806,,Transcarioca,,,regular,4wtm,1,Méier,678,19806.2628940706
+124,23249,,Intersul,,,regular,4y0j,1,Méier,476,23249.70619662
+125,26736,,Transcarioca,,,frescao,50ix,0,Castelo,2110,26736.8872191726
+126,24250,,Transcarioca,,,regular,53fs,1,Riocentro,SPA613,24250.9183047439
+127,11665,,Intersul,,,regular,5a65e29a-25a0-49e4-a861-1601b80d5a7b,1,Largo do Machado,133,11665.3846644876
+128,31888,,Transcarioca,,,regular,5au5,0,Candelária,390,31888.3334756633
+129,26627,,Transcarioca,,,regular,5d24b6b9-0c35-4068-861e-9cb6af288387,0,Pontal,810,26627.5183336487
+130,14112,,Santa Cruz,,,regular,5ef72db7-bb22-49e7-9a86-ccff200ce752,1,Jardim Palmares,893,14112.7803233329
+131,39799,,Internorte,,,regular,5fzx,0,Passeio,399,39799.5905381857
+132,33031,,Internorte,,,regular,5hoo,0,Saens Peña,634,33031.276429915
+133,41008,,Internorte,,,regular,5hus,1,Bananal,SN634,41008.7388675542
+134,29253,,Internorte,,,regular,5hya,1,Padre Miguel,LECD114,29253.0692920549
+135,23471,,Santa Cruz,,,regular,5i6v,0,Circular,SN895,23471.4516650908
+136,11445,,Intersul,,,regular,5icv,1,Andaraí,217,11445.6057082729
+137,8053,,Santa Cruz,,,regular,5lsi,0,Circular,894,8053.92462152558
+138,28671,,Transcarioca,,,regular,5lyo,0,Recreio dos Bandeirantes,961,28671.1443125751
+139,28523,,Internorte,,,regular,5mve,0,Bonsucesso,LECD114,28523.6942463376
+140,48436,,Transcarioca,,,regular,5ppb,1,Recreio dos Bandeirantes,361,48436.546047479
+141,29479,,Transcarioca,,,regular,5rss,1,Méier,692,29479.7679434499
+142,16032,,Intersul,,,regular,5uc7,0,Leme,SN538,16032.8205328422
+143,6353,,Transcarioca,,,regular,60cm,1,Colônia,SV831,6353.65185419212
+144,27434,,Transcarioca,,,regular,60or,1,Terminal Taquara,SN810,27434.8695504721
+145,24175,,Internorte,,,regular,60pk,1,Madureira,254,24175.4445329141
+146,21897,,Internorte,,,regular,61z8,1,Terminal Deodoro,908,21897.0579692896
+147,26845,,Internorte,,,regular,62cfa6d6-5bae-4012-b0e0-b8ac4dc2cce9,1,Bananal,910,26845.8678851478
+148,24257,,Transcarioca,,,frescao,62h7,1,Riocentro,LECD125,24257.967301762
+149,12406,,Intersul,,,regular,62mw,1,Furnas,448,12406.5761939706
+150,28247,,Internorte,,,regular,63ul,1,Bananal,323,28247.5913164169
+151,22536,,Internorte,,,regular,648e,1,Engenheiro Leal,311,22536.2932813923
+152,14369,,Intersul,,,regular,67l0,0,Circular,519,14369.076697065
+153,33463,,Internorte,,,regular,68r3,1,Méier,696,33463.2120832107
+154,19540,,MOBI-Rio,,,brt,6a84,0,Terminal Alvorada,35,19540.7137407003
+155,22085,,Santa Cruz,,,regular,6a8e,1,São Fernando,840,22085.7413009542
+156,36520,,Internorte,,,regular,6dma,1,Marechal Hermes,378,36520.1015309587
+157,24995,,Internorte,,,frescao,6dzv,1,Bancários,2344,24995.5087620726
+158,27093,,Transcarioca,,,regular,6jfq,1,Rio das Pedras,557,27093.6058739655
+159,22606,,MOBI-Rio,,,brt,6mtl,1,Terminal Deodoro,51,22606.7817301431
+160,17467,,Internorte,,,regular,6n94,1,Pavuna,SP795,17467.1273386603
+161,22313,,Internorte,,,regular,6ntj,0,Castelo,SN238,22313.3202803742
+162,19619,,MOBI-Rio,,,brt,6otz,0,Terminal Alvorada,40,19619.8561111488
+163,39346,,Santa Cruz,,,regular,6ph8,0,Candelária,300,39346.4327405389
+164,38660,,Internorte,,,regular,6rzc,0,Saens Peña,SN634,38660.423913514
+165,24437,,Internorte,,,regular,6t2x,1,Marechal Hermes,SP265,24437.4187950678
+166,29364,,Transcarioca,,,frescao,6xgk,0,Castelo,2345,29364.3071780949
+167,18556,,Intersul,,,regular,6xgz,1,São Januário,473,18556.9860101212
+168,74846,,Santa Cruz,,,frescao,6yh6,1,Terminal Campo Grande,2338,74846.0934403392
+169,16436,,MOBI-Rio,,,brt,71i9,1,Campo Grande,17,16436.5294743763
+170,10306,,Santa Cruz,,,regular,72jl,0,Inhoaíba,841,10306.292718412
+171,4960,,Transcarioca,,,regular,7315d981-cc79-4dd9-b047-ad1850d7b6ea,1,Colônia,831,4960.7028240027
+172,25960,,Internorte,,,regular,74ji,1,Méier,455,25960.0264843128
+173,76070,,Santa Cruz,,,frescao,75cb,0,Castelo,2338,76070.2606236468
+174,12246,,Santa Cruz,,,regular,75e2dbf7-3a7c-4336-8804-d04d5d9840e7,0,Campo Grande,893,12246.7119978468
+175,16079,,Intersul,,,regular,77tg,1,Alto Gávea,105,16079.8436230902
+176,15669,,MOBI-Rio,,,brt,78km,0,Santa Cruz,17,15669.9742856016
+177,26324,,Transcarioca,,,regular,7a69,0,Candelária,SN363,26324.1925731244
+178,22588,,Internorte,,,regular,7chn,0,Terminal Gentileza,SP265,22588.0247372911
+179,32659,,Santa Cruz,,,regular,7d078f19-2746-4344-9b3c-e020f6a3183f,1,Sepetiba,898,32659.9600313406
+180,37646,,Transcarioca,,,regular,7dpo,0,Candelária,368,37646.2602972951
+181,14158,,Internorte,,,regular,7ebr,0,Terminal Fundão,SP328,14158.75775467
+182,46066,,Santa Cruz,,,regular,7ecm,0,Metrô Coelho Neto,753,46066.5579268747
+183,46076,,Transcarioca,,,regular,7g5m,0,Recreio dos Bandeirantes,315,46076.1673516826
+184,6705,,Intersul,,,regular,7h8g,0,Castelo,201,6705.37874883416
+185,13447,,Internorte,,,regular,7kxh,1,Bananal,SP328,13447.5587183814
+186,17508,,Internorte,,,regular,7lx7,0,Castelo,SN232,17508.881855024
+187,6994,,Intersul,,,regular,7qih,1,Central,117,6994.76347476192
+188,21436,,MOBI-Rio,,,brt,7uyq,1,Pontal,18,21436.3791667693
+189,18551,,Internorte,,,regular,7vu5,0,Circular,LECD116,18551.8241858476
+190,24146,,Transcarioca,,,regular,7x13,1,Cidade de Deus,SPA550,24146.5385506824
+191,29009,,Internorte,,,regular,7xyf,0,Castelo,SN265,29009.3012058681
+192,28644,,Internorte,,,regular,7z3u,1,Bananal,328,28644.3500700712
+193,29706,,Transcarioca,,,regular,7zri,1,Taquara,341,29706.8567761152
+194,17089,,Intersul,,,regular,80cb,1,Candelária,SN209,17089.1994766153
+195,16251,,Internorte,,,regular,825u,0,Terminal Gentileza,606,16251.722649843
+196,33307,,Santa Cruz,,,regular,82cc8479-53d1-4b34-8ffb-f1bd5478bc28,0,Praça da República,383,33307.1664794019
+197,23310,,Santa Cruz,,,regular,82n7,0,Circular,743,23310.3256701882
+198,38303,,Santa Cruz,,,regular,82wb,1,Terminal Sulacap,300,38303.5220367399
+199,19150,,Transcarioca,,,regular,82xo,0,Vila Valqueire,678,19150.0005280779
+200,45826,,Santa Cruz,,,frescao,831p,1,Bangu,2310,45826.7090344133
+201,22222,,Internorte,,,regular,83a1,0,Tiradentes,335,22222.1200962675
+202,24589,,Transcarioca,,,regular,83ccb7af-09c8-4561-b82d-cbac750e601a,1,Terminal Tanque,878,24589.3869694199
+203,53650,,Santa Cruz,,,frescao,83td,0,Castelo,2336,53650.734285948
+204,21438,,MOBI-Rio,,,brt,83ve,0,Terminal Alvorada,35,21438.116774748
+205,70078,,Santa Cruz,,,frescao,8739,0,Carioca,2303,70078.3588889661
+206,15569,,Internorte,,,regular,87e4,1,Méier,663,15569.769671359
+207,16828,,Intersul,,,regular,8ah4,1,Gávea-PUC,157,16828.249510083
+208,25047,,Transcarioca,,,regular,8bai,1,Rio das Pedras,961,25047.654458502
+209,27085,,Transcarioca,,,regular,8d7z,0,Metrô Del Castilho,611,27085.9756732554
+210,22512,,Internorte,,,regular,8e13,0,Saens Peña,623,22512.8198970475
+211,18420,,Intersul,,,regular,8fzm,1,Vila Isabel,433,18420.3348723146
+212,30406,,Intersul,,,regular,8hfi,0,Leblon,110,30406.0925125649
+213,29038,,MOBI-Rio,,,brt,8jpz,1,Magarça,16,29038.0795184831
+214,23553,,MOBI-Rio,,,brt,8jzx,0,Santa Efigênia,43,23553.2901670978
+215,27143,,Transcarioca,,,regular,8ncs,1,Ramos (Praia),940,27143.1653650501
+216,10657,,MOBI-Rio,,,brt,8nd5,1,Terminal Aroldo Melodia,90,10657.8979071368
+217,24312,,Internorte,,,regular,8s72,1,Marechal Hermes,928,24312.0718404988
+218,31981,,Transcarioca,,,regular,8vtj,0,Terminal Gentileza,SN353,31981.5202186508
+219,3895,,Intersul,,,regular,8w0q,0,Muda,626,3895.7639779857
+220,13762,,Intersul,,,regular,8wo6,1,Terminal Gentileza,SV112,13762.1174793327
+221,29802,,Transcarioca,,,regular,8zt8,0,Saens Peña,601,29802.1285436881
+222,13193,,Intersul,,,regular,904y,0,Alto Gávea,112,13193.9015769222
+223,15806,,Santa Cruz,,,regular,90sj,0,Terminal Mato Alto,LECD119,15806.2521560655
+224,34655,,Internorte,,,regular,923i,0,Castelo,SR362,34655.5763423055
+225,11299,,Transcarioca,,,regular,92s8,1,Gardênia Azul,932,11299.9640745591
+226,28023,,Transcarioca,,,regular,934c,1,Terminal Tanque,565,28023.9338152082
+227,75715,,Santa Cruz,,,regular,95vp,1,Cesarão,SN388,75715.2403973917
+228,19742,,Intersul,,,regular,96cu,1,Rocinha,SN538,19742.7077205071
+229,23374,,Santa Cruz,,,regular,97k8,1,Bangu,794,23374.1394977765
+230,19651,,Internorte,,,regular,97om,1,Água Santa,239,19651.1614186908
+231,28588,,Internorte,,,regular,986i,0,Castelo,325,28588.8248632152
+232,18632,,Internorte,,,regular,98sl,0,Méier,653,18632.7709975068
+233,11060,,MOBI-Rio,,,brt,98zp,0,Terminal Deodoro,68,11060.7693466508
+234,71168,,Santa Cruz,,,regular,9ann,0,Candelária,SN388,71168.8499879264
+235,36861,,Internorte,,,regular,9bbf,0,Praça da Bandeira,SV624,36861.5101091065
+236,15460,,Transcarioca,,,regular,9d55422a-d473-4b6d-93ca-9be9cd7ef928,1,Terminal Taquara,900,15460.1035580531
+237,18077,,Intersul,,,regular,9ftt,1,Rocinha,539,18077.738445951
+238,31105,,Transcarioca,,,regular,9h0e,0,Terminal Alvorada,692,31105.2353530539
+239,8732,,Intersul,,,regular,9koq,1,Santa Alexandrina,201,8732.15485307106
+240,17515,,Internorte,,,regular,9ptt,0,Castelo,232,17515.4046340186
+241,22561,,Santa Cruz,,,regular,9r5c,0,Terminal Recreio,SV899,22561.2591235539
+242,19635,,Transcarioca,,,regular,9sc5,1,Rio das Pedras,SV863,19635.8570542859
+243,23416,,MOBI-Rio,,,brt,9sit,1,Pingo D'Água,19,23416.2898262322
+244,25204,,MOBI-Rio,,,brt,9ttx,0,Terminal Gentileza,60,25204.3826989342
+245,8605,,Transcarioca,,,regular,9u3h,0,Irajá,712,8605.84711017712
+246,43409,,Santa Cruz,,,regular,9un7,1,Santa Cruz,754,43409.9406443486
+247,21053,,Transcarioca,,,regular,9uzp,1,Terminal Taquara,SN954,21053.8624260815
+248,40926,,Internorte,,,regular,9vau,1,Mariópolis,SN624,40926.5752933632
+249,17961,,Transcarioca,,,regular,9vre,0,Madureira,775,17961.9508562202
+250,79272,,Santa Cruz,,,frescao,E2337AAA0AVRM01,1,Santa Cruz,2337,79272.4138296201
+251,75606,,Transcarioca,,,frescao,E2918AAA0AIDU01,0,Circular,2918,75606.2573061015
+252,25158,,Transcarioca,,,regular,O0038CAA0AIDU01,0,Saens Peña,645,25158.6526821379
+253,16487,,Transcarioca,,,regular,O0039CAA0AIDU01,0,Vargem Grande,817,16487.4693150478
+254,14983,,Transcarioca,,,regular,O0039CAA0AVDU01,1,Piabas,817,14983.2339642365
+255,17144,,Transcarioca,,,regular,O0042CAA0AIDU01,0,Joatinga,990,17144.6974028191
+256,15244,,Transcarioca,,,regular,O0042CAA0AVDU01,1,Merck,990,15244.3075666658
+257,6177,,Santa Cruz,,,regular,O0044CAA0AIDU01,0,Campo Grande,808,6177.4025458541
+258,6846,,Santa Cruz,,,regular,O0044CAA0AVDU01,1,Salim,808,6846.47940731116
+259,22836,,Santa Cruz,,,regular,O0045CAA0AIDU01,1,Barra de Guaratiba,899,22836.9394324286
+260,20334,,Santa Cruz,,,regular,O0045CAA0AVDU01,0,Terminal Recreio,899,20334.3173146848
+261,18186,,Intersul,,,regular,O0112AAA0AVDU03,1,Terminal Gentileza,112,18186.0157673527
+262,11662,,Intersul,,,regular,O0133AAA0AVDU02,1,Largo do Machado,SN133,11662.9745877098
+263,10404,,Intersul,,,regular,O0202AAA0AVDU02,1,Rio Comprido,202,10404.3921238061
+264,12757,,Intersul,,,regular,O0222AAA0AIDU01,0,Gamboa,222,12757.6252742838
+265,13480,,Intersul,,,regular,O0222AAA0AVRM01,1,Vila Isabel,222,13480.5938891279
+266,10923,,Intersul,,,regular,O0229AAA0AIDU02,0,Castelo,229,10923.5696042588
+267,16217,,Internorte,,,regular,O0232AAA0AVDU01,1,Lins de Vasconcelos,SN232,16217.7310985647
+268,33368,,Internorte,,,regular,O0298AAA0AIDU01,0,Castelo,SN298,33368.1845034063
+269,33848,,Internorte,,,regular,O0298AAA0AVDU01,1,Acari,SN298,33848.1338136239
+270,38877,,Santa Cruz,,,regular,O0300AAR0AIDU01,0,Candelária,SR300,38877.7672337307
+271,38429,,Santa Cruz,,,regular,O0300AAR0AVDU01,1,Terminal Sulacap,SR300,38429.0392244509
+272,27695,,Internorte,,,regular,O0328AAV0AIDU01,0,Candelária,SR328,27695.4625734548
+273,28643,,Internorte,,,regular,O0328AAV0AVDU01,1,Bananal,SR328,28643.5444579869
+274,32048,,Internorte,,,regular,O0342AAR0AIDU01,0,Castelo,SR342,32048.174467063
+275,28663,,Internorte,,,regular,O0342AAR0AVDU02,1,Jardim América,SR342,28663.1050662766
+276,37348,,Transcarioca,,,regular,O0352AAA0AVDU02,1,Riocentro,352,37348.6192587733
+277,28531,,Internorte,,,regular,O0355AAR0AIDU01,0,Praça Tiradentes,SR355,28531.2163243911
+278,29101,,Internorte,,,regular,O0355AAR0AVDU01,1,Madureira,SR355,29101.1000330279
+279,39839,,Santa Cruz,,,regular,O0369AAA0AVDU01,1,Bangu,369,39839.8707940644
+280,35621,,Internorte,,,regular,O0378AAR0AIDU01,0,Castelo,SR378,35621.5766371358
+281,36493,,Internorte,,,regular,O0378AAR0AVDU01,1,Marechal Hermes,SR378,36493.6819023184
+282,44030,,Santa Cruz,,,regular,O0393AAR0AIDU01,0,Candelária,SR393,44030.0613037009
+283,45228,,Santa Cruz,,,regular,O0393AAR0AVDU01,1,Bangu,SR393,45228.5260896207
+284,24518,,Internorte,,,regular,O0456AAA0AIDU01,0,Copacabana,456,24518.615796299
+285,26411,,Internorte,,,regular,O0456AAA0AVDU01,1,Norte Shopping,456,26411.4105140624
+286,29812,,Intersul,,,regular,O0474AAN0AIDU02,0,Copacabana,SN474,29812.7928286389
+287,21330,,Internorte,,,regular,O0629AAA0AVDU01,1,Irajá,SN629,21330.3369493296
+288,32940,,Internorte,,,regular,O0639AAA0AIDU01,0,Saens Peña,SN639,32940.2462724477
+289,34026,,Internorte,,,regular,O0639AAA0AVDU01,1,Jardim América,SN639,34026.9038338047
+290,37524,,Internorte,,,regular,O0696AAA0AVDU01,1,Méier,SN696,37524.638808591
+291,18181,,Santa Cruz,,,regular,O0745AAA0AIDU01,0,Cascadura,745,18181.0195657787
+292,19077,,Santa Cruz,,,regular,O0745AAA0AVDU01,1,Bangu,745,19077.0030255653
+293,18752,,Santa Cruz,,,regular,O0746AAA0AIDU01,0,Cascadura,746,18752.8794275365
+294,19430,,Santa Cruz,,,regular,O0746AAA0AVDU01,1,Jabour,746,19430.1239265661
+295,49185,,Santa Cruz,,,regular,O0756AAA0AIDU01,0,Metrô Coelho Neto,756,49185.5676415628
+296,48600,,Santa Cruz,,,regular,O0756AAA0AVDU01,1,Santa Cruz,756,48600.3569690594
+297,47013,,Santa Cruz,,,regular,O0759AAA0AIDU01,0,Metrô Coelho Neto,759,47013.1125333026
+298,46302,,Santa Cruz,,,regular,O0759AAA0AVDU01,1,Cesarão,759,46302.683183754
+299,40479,,Santa Cruz,,,regular,O0759AAP0AIDU01,0,Terminal Deodoro,SP759,40479.4178556088
+300,42145,,Santa Cruz,,,regular,O0759AAP0AVDU01,1,Cesarão,SP759,42145.8589425011
+301,14520,,Santa Cruz,,,regular,O0769AAA0AIDU01,0,Terminal Deodoro,SP918,14520.5926436706
+302,17252,,Santa Cruz,,,regular,O0769AAA0AVDU01,1,Jardim Violeta,SP918,17252.794832662
+303,29043,,Santa Cruz,,,regular,O0770AAA0AVDU01,1,Campo Grande,770,29043.0595687372
+304,25362,,Santa Cruz,,,regular,O0777AAV0AVDU02,1,Padre Miguel,SV777,25362.7586748289
+305,36245,,Santa Cruz,,,regular,O0790AAV0AVDU02,1,Campo Grande,SV790,36245.4681576803
+306,21744,,Santa Cruz,,,regular,O0801AAA0AIDU01,0,Taquara,801,21744.5440602768
+307,25628,,Santa Cruz,,,regular,O0801AAA0AVDU01,1,Bangu,801,25628.1527065259
+308,13540,,Santa Cruz,,,regular,O0801AAP0AIDU01,0,Terminal Sulacap,SP801,13540.8844185504
+309,14512,,Santa Cruz,,,regular,O0801AAP0AVDU01,1,Bangu,SP801,14512.1229435416
+310,15239,,Santa Cruz,,,regular,O0802AAA0AIDU01,1,Terminal Campo Grande,802,15239.8873348269
+311,13060,,Santa Cruz,,,regular,O0802AAA0AVDU01,0,Bangu,802,13060.1492017199
+312,25551,,Santa Cruz,,,regular,O0804AAA0AVDU01,1,Terminal Curral Falso,LECD109,25551.5051972655
+313,7103,,Santa Cruz,,,regular,O0809AAA0AIDU01,0,Santa Cruz,809,7103.75997394003
+314,7786,,Santa Cruz,,,regular,O0809AAA0AVDU01,1,Sagrado Coração,809,7786.60076471426
+315,13419,,Santa Cruz,,,regular,O0822AAA0AIDU01,0,Circular,822,13419.877908831
+316,22678,,Santa Cruz,,,regular,O0825AAA0AIDU02,0,Jesuítas,825,22678.3569634398
+317,21131,,Santa Cruz,,,regular,O0825AAA0AVDU02,1,Campo Grande,825,21131.2498476152
+318,6008,,Transcarioca,,,regular,O0829AAA0AIDU01,0,Circular,829,6008.10635524746
+319,12128,,Santa Cruz,,,regular,O0833AAA0AIDU02,0,Campo Grande,833,12128.1062500162
+320,12127,,Santa Cruz,,,regular,O0833AAA0AVDU02,1,Conjunto Manguariba,833,12127.2431963483
+321,9100,,Santa Cruz,,,regular,O0835AAA0AIDU01,0,Terminal Campo Grande,835,9100.56489609592
+322,9647,,Santa Cruz,,,regular,O0835AAA0AVDU01,1,Largo do Correia,835,9647.52073227941
+323,8520,,Santa Cruz,,,regular,O0837AAA0AIDU01,0,Conjunto da Marinha,837,8520.37772094964
+324,13747,,Santa Cruz,,,regular,O0838AAA0AIDU01,1,Terminal Campo Grande,838,13747.0128566543
+325,14404,,Santa Cruz,,,regular,O0838AAA0AVDU01,0,Terminal Magarça,838,14404.7150790445
+326,12218,,Santa Cruz,,,regular,O0843AAA0AIDU01,0,Circular,843,12218.9680027806
+327,6790,,Transcarioca,,,regular,O0844AAA0AVDU02,0,Circular,844,6790.76513884659
+328,7515,,Santa Cruz,,,regular,O0846AAA0AIDU01,0,Terminal Campo Grande,SN846,7515.91378427382
+329,7662,,Santa Cruz,,,regular,O0846AAA0AVDU01,1,Rio da Prata,SN846,7662.20754390799
+330,7011,,Santa Cruz,,,regular,O0847AAA0AIDU01,0,Terminal Campo Grande,847,7011.41107456963
+331,7188,,Santa Cruz,,,regular,O0847AAA0AVDU01,1,Rio da Prata,847,7188.39979817582
+332,17829,,Santa Cruz,,,regular,O0849AAA0AIDU01,0,Campo Grande,849,17829.3664498721
+333,18731,,Santa Cruz,,,regular,O0849AAA0AVDU01,1,Base Aérea de Santa Cruz,849,18731.4862771141
+334,9559,,Santa Cruz,,,regular,O0850AAA0AIDU01,0,Campo Grande,850,9559.60064951102
+335,8984,,Santa Cruz,,,regular,O0850AAA0AVDU01,1,Mendanha,850,8984.00531906189
+336,17548,,Santa Cruz,,,regular,O0851AAA0AIDU01,0,Escola Amazonas,851,17548.4660016816
+337,25698,,Santa Cruz,,,regular,O0854AAPAAIDU01,0,Ilha de Guaratiba,854,25698.7928302094
+338,23088,,Santa Cruz,,,regular,O0854AAPAAVDU01,1,Terminal Campo Grande,854,23088.5307051007
+339,19680,,Transcarioca,,,regular,O0861AAA0AIDU01,0,Curicica,861,19680.5113904706
+340,17630,,Transcarioca,,,regular,O0861AAA0AVDU01,1,Rio das Pedras,861,17630.5479114967
+341,11354,,Santa Cruz,,,regular,O0864AAA0AIDU01,0,Terminal Campo Grande,LECD122,11354.8723563283
+342,11243,,Santa Cruz,,,regular,O0864AAA0AVDU01,1,Bangu,LECD122,11243.9487873343
+343,4864,,Transcarioca,,,regular,O0865AAA0AIDU01,0,Terminal Taquara,865,4864.96161649999
+344,4863,,Transcarioca,,,regular,O0865AAA0AVDU01,1,Pau da Fome,865,4863.80155383511
+345,40779,,Santa Cruz,,,regular,O0866AAA0AIDU01,0,Circular,866,40779.9176540719
+346,18341,,Santa Cruz,,,regular,O0866AAV0AIDU01,1,Terminal Campo Grande,SV866,18341.8842049825
+347,29567,,Santa Cruz,,,regular,O0867AAE0AIDU01,0,Terminal Campo Grande,SE867,29567.7162478382
+348,30677,,Santa Cruz,,,regular,O0867AAE0AVDU01,1,Barra de Guaratiba,SE867,30677.9590061212
+349,6713,,Santa Cruz,,,regular,O0869AAA0AIDU01,0,Campo Grande,869,6713.76878618284
+350,9067,,Santa Cruz,,,regular,O0869AAA0AVDU01,1,Santa Margarida,869,9067.48163162699
+351,18632,,Santa Cruz,,,regular,O0871AAA0AVDU02,1,Terminal Pingo D'Água,871,18632.9910514579
+352,13534,,Transcarioca,,,regular,O0880AAA0AIDU01,0,Terminal Alvorada,880,13534.2742192339
+353,10619,,Transcarioca,,,regular,O0880AAA0AVDU01,1,Rio das Pedras,880,10619.0540879781
+354,11073,,Santa Cruz,,,regular,O0892AAA0AIDU02,0,Circular,892,11073.501409606
+355,12246,,Santa Cruz,,,regular,O0893AAA0AIDU01,0,Campo Grande,SN893,12246.9166770698
+356,14161,,Santa Cruz,,,regular,O0893AAA0AVDU01,1,Jardim Palmares,SN893,14161.0653803404
+357,13376,,Santa Cruz,,,regular,O0895AAA0AIDU01,0,Campo Grande,895,13376.7380420695
+358,12811,,Santa Cruz,,,regular,O0895AAA0AVDU01,1,Serrinha,895,12811.4936199697
+359,25950,,Santa Cruz,,,regular,O0896AAA0AIDU01,1,Terminal Campo Grande,SN857,25950.7180712639
+360,13172,,Santa Cruz,,,regular,O0897AAA0AIDU01,0,Terminal Pingo D'Água,SN897,13172.0053985871
+361,14318,,Santa Cruz,,,regular,O0897AAA0AVDU01,1,Santa Cruz,SN897,14318.3425418394
+362,30262,,Santa Cruz,,,regular,O0898AAA0AIDU01,0,Campo Grande,SN898,30262.7464097671
+363,32657,,Santa Cruz,,,regular,O0898AAA0AVDU01,1,Sepetiba,SN898,32657.8841335543
+364,16212,,Internorte,,,regular,O0905AAA0AIDU01,0,Irajá,905,16212.2831099249
+365,17446,,Internorte,,,regular,O0905AAA0AVDU01,1,Bonsucesso,905,17446.526659987
+366,28958,,Internorte,,,regular,O0906AAA0AIDU02,0,Caju,906,28958.6875909059
+367,23593,,Internorte,,,regular,O0906AAA0AVDU02,1,Jardim América,906,23593.6722556294
+368,14704,,Internorte,,,regular,O0913AAA0AIDU02,0,Terminal Fundão,913,14704.087870714
+369,9518,,Internorte,,,regular,O0913AAA0AVDU02,1,Metrô Del Castilho,913,9518.26712911849
+370,14932,,Internorte,,,regular,O0915AAA0AIDU02,0,Aeroporto Internacional,915,14932.4496670224
+371,14222,,Internorte,,,regular,O0915AAA0AVDU02,1,Bonsucesso,915,14222.2233367674
+372,23924,,Internorte,,,regular,O0919AAA0AIDU02,0,Maré,919,23924.3518829991
+373,21820,,Internorte,,,regular,O0919AAA0AVDU02,1,Pavuna,919,21820.3572635471
+374,22304,,Internorte,,,regular,O0920AAA0AIDU01,0,Bonsucesso,920,22304.9997542994
+375,21540,,Internorte,,,regular,O0920AAA0AVDU01,1,Pavuna,920,21540.7083235902
+376,9618,,Internorte,,,regular,O0922AAA0AIDU02,0,Terminal Fundão,922,9618.60643559853
+377,10577,,Internorte,,,regular,O0922AAA0AVDU02,1,Tubiacanga,922,10577.4026608105
+378,18263,,Internorte,,,regular,O0925AAA0AIDU02,0,Bancários,925,18263.8102912111
+379,18915,,Internorte,,,regular,O0925AAA0AVDU02,1,Aeroporto Internacional,925,18915.6436255511
+380,26728,,Internorte,,,regular,a0188f5b-68f4-4e19-872a-abace8c4344d,0,Irajá,910,26728.8378731039
+381,19071,,Intersul,,,regular,a151138c-e2db-4638-93e3-f4bfb0bd6db9,0,Caju,209,19071.0561166107
+382,19135,,Santa Cruz,,,regular,a1e1ffc2-5778-4ed9-bfcd-e6573b9de459,0,Taquara,803,19135.3191250425
+383,9386,,Intersul,,,regular,a20e6a6d-a5d4-4ea1-8ab1-1da972ef6011,0,Terminal Gentileza,133,9386.65563299237
+384,39596,,Transcarioca,,,regular,a2rb,1,Riocentro,348,39596.3348458201
+385,31278,,Transcarioca,,,regular,a56f,1,Terminal Alvorada,552,31278.0544946353
+386,28024,,Transcarioca,,,regular,a5yt,1,Terminal Tanque,SN565,28024.844112959
+387,53058,,Santa Cruz,,,regular,a927,0,Candelária,397,53058.5746634015
+388,54197,,Santa Cruz,,,frescao,ab43,1,Campo Grande,2336,54197.3181460855
+389,27890,,Internorte,,,frescao,ac19,1,Bananal,2342,27890.9376083214
+390,17943,,Santa Cruz,,,regular,afgt,0,Terminal Sulacap,LECD121,17943.8922176565
+391,15211,,MOBI-Rio,,,brt,alqu,0,Manacéia-Madureira,42,15211.4942310377
+392,13758,,Transcarioca,,,regular,am75,0,Madureira,SP766,13758.3012845013
+393,26151,,Transcarioca,,,regular,amaf,1,Terminal Tanque,SN878,26151.0466024982
+394,24381,,Intersul,,,regular,ao0v,0,Circular,584,24381.6859096363
+395,19669,,Transcarioca,,,regular,apd5,0,Curicica,SN861,19669.4645142258
+396,35316,,Transcarioca,,,regular,apjr,0,Terminal Alvorada,302,35316.0666794301
+397,16436,,MOBI-Rio,,,brt,aq7f,1,Campo Grande,17,16436.5294743763
+398,20658,,Transcarioca,,,regular,arib,1,Terminal Taquara,SP810,20658.3163714052
+399,34984,,Internorte,,,regular,aroe,0,Castelo,362,34984.0235102062
+400,13032,,Santa Cruz,,,regular,atna,0,Circular,SN821,13032.4018340084
+401,3951,,Intersul,,,regular,au9u,0,Metrô Saens Peña,603,3951.62182719425
+402,22455,,Santa Cruz,,,regular,avb4,1,Capoeira Grande,856,22455.4013750586
+403,10621,,Transcarioca,,,regular,awj6,0,Terminal Alvorada,SV863,10621.0143609719
+404,32927,,Internorte,,,regular,axhq,0,Saens Peña,639,32927.5710247216
+405,12500,,Intersul,,,regular,ay3w,0,Metrô Jardim de Alah,585,12500.1239684605
+406,28829,,MOBI-Rio,,,brt,b4ei,1,Penha,46,28829.5161165885
+407,24741,,Santa Cruz,,,regular,b4rv,0,Terminal Campo Grande,884,24741.5310757379
+408,37325,,Internorte,,,regular,b6cr,1,Bananal,SN328,37325.6068231561
+409,7503,,Santa Cruz,,,regular,b7c12a1c-a8af-4935-807d-afdd0b5a0664,0,Terminal Campo Grande,846,7503.8728033106
+410,35397,,Intersul,,,frescao,b81p,0,Aeroporto Internacional,2024,35397.4600081863
+411,24364,,MOBI-Rio,,,brt,baeg,1,Terminal Aroldo Melodia,42,24364.0750717326
+412,17000,,Transcarioca,,,regular,bc94,1,Madureira,766,17000.1556696466
+413,39327,,Internorte,,,regular,bemk,0,Candelária,386,39327.4776131067
+414,29207,,Transcarioca,,,regular,bfne,0,Circular,987,29207.4364431863
+415,30297,,Internorte,,,regular,bh49,0,General Osório,483,30297.9178613838
+416,31862,,Internorte,,,regular,bjdi,1,Bancários,492,31862.1506146144
+417,18490,,Santa Cruz,,,regular,bjzh,0,Santa Cruz,SN885,18490.6331113421
+418,27098,,Internorte,,,regular,bkd5,1,Ribeira,327,27098.262046548
+419,42918,,Internorte,,,regular,bmph,1,Mariópolis,SV624,42918.3124830838
+420,34718,,Internorte,,,regular,bogg,1,Bananal,635,34718.1931541677
+421,24985,,Santa Cruz,,,regular,bpq0,1,Campo Grande,796,24985.845794301
+422,23983,,Transcarioca,,,regular,bry0,0,Metrô Del Castilho,SPA613,23983.7608328648
+423,8863,,Intersul,,,regular,bvj2,0,Castelo,202,8863.44462156736
+424,35252,,Santa Cruz,,,regular,bw4s,1,Campo Grande,790,35252.5018110368
+425,11796,,Internorte,,,regular,by87,1,Vila Cruzeiro,721,11796.1361646665
+426,11270,,Intersul,,,regular,byth,0,Central,SN007,11270.6595773513
+427,14722,,MOBI-Rio,,,frescao,bzfm,1,Galeão,ESP01,14722.7207173269
+428,21683,,Santa Cruz,,,regular,c0ed6e59-3c16-40a6-a95a-9d755039f22a,1,Jabour,803,21683.1185290834
+429,19136,,Santa Cruz,,,regular,c0nv,0,Taquara,SN803,19136.1253037556
+430,34026,,Internorte,,,regular,c26k,0,Saens Peña,SVB665,34026.8027225003
+431,25980,,Intersul,,,regular,c2bn,1,Grajaú,435,25980.0354850981
+432,32117,,Transcarioca,,,regular,c2fn,1,Gardênia Azul,353,32117.1559219889
+433,57585,,Transcarioca,,,regular,c3ay,0,Rio Sul,554,57585.1305748557
+434,29964,,Santa Cruz,,,regular,c6c4e29e-d25d-4f83-83ce-a048a89a2670,0,Marechal Hermes,731,29964.0172751053
+435,18121,,Transcarioca,,,regular,c7e2,0,Freguesia,766,18121.2336947686
+436,31094,,Internorte,,,regular,ca49,1,Penha,483,31094.7684922316
+437,21696,,Santa Cruz,,,regular,ca605609-4f8c-4e75-a384-02baa71ff896,0,Campo Grande,840,21696.5537373
+438,30116,,Internorte,,,regular,ca8d,0,Saens Peña,SN629,30116.2295081866
+439,23863,,MOBI-Rio,,,brt,cbdp,1,Terminal Aroldo Melodia,43,23863.4003080548
+440,19007,,Santa Cruz,,,regular,cbyf,1,Vila Aliança,SP389,19007.485891659
+441,30693,,Transcarioca,,,regular,cces,0,Copacabana,557,30693.6315174342
+442,28415,,Santa Cruz,,,regular,cf7771c4-322c-49d6-86ae-c72d6c0ea485,1,Campo Grande,731,28415.4590600106
+443,41064,,Internorte,,,regular,ch59,0,Passeio,SR384,41064.761903964
+444,36040,,Santa Cruz,,,regular,ci6k,0,Terminal Deodoro,SV853,36040.8620957408
+445,50481,,Santa Cruz,,,regular,cjd2,1,Terminal Campo Grande,397,50481.565590429
+446,15717,,Intersul,,,regular,ckvb,0,Leme,539,15717.7631545478
+447,29599,,Transcarioca,,,regular,cnsa,1,Santa Maria,601,29599.8814294339
+448,15549,,Santa Cruz,,,regular,coc0,1,Rio da Prata,LECD119,15549.2980327893
+449,36517,,Transcarioca,,,regular,cq6q,0,Central,309,36517.6152513182
+450,10745,,Santa Cruz,,,regular,cr4i,1,Pedregoso,830,10745.3776454823
+451,6286,,MOBI-Rio,,,brt,csy6,1,Terminal Alvorada,22,6286.59272978355
+452,29087,,Internorte,,,frescao,cxe2,1,Jardim América,2305,29087.9636217354
+453,23996,,MOBI-Rio,,,brt,czs8,0,Terminal Recreio,51,23996.4190189756
+454,16566,,Intersul,,,regular,d0rh,1,Terminal Gentileza,167,16566.8773351086
+455,14300,,Santa Cruz,,,regular,d2fm,0,Santa Cruz,870,14300.6417649124
+456,26896,,Internorte,,,regular,d5ql,0,Méier,SV669,26896.3755269341
+457,14186,,Intersul,,,regular,d8423ed2-8b8c-49e4-a290-7db38ca33705,1,Candelária,209,14186.2700244425
+458,20856,,Santa Cruz,,,regular,davx,0,Terminal Pingo D'Água,SV866,20856.1536517351
+459,23378,,Internorte,,,regular,dbod,1,Irajá,SVB685,23378.8493529183
+460,33625,,Internorte,,,regular,dcq8,0,Candelária,SN328,33625.7598341406
+461,15445,,Intersul,,,regular,de59,0,Circular,518,15445.5628672417
+462,15261,,Transcarioca,,,regular,dfa4e667-06fb-4d22-88e3-0a045f0e27a0,0,Downtown,900,15261.1545318652
+463,22566,,Santa Cruz,,,regular,dgwb,0,Terminal Deodoro,765,22566.3963263566
+464,19075,,Internorte,,,regular,dk5r,0,Candelária,312,19075.7579149562
+465,30659,,Transcarioca,,,regular,dl64,0,Candelária,338,30659.8460312121
+466,14968,,Santa Cruz,,,regular,domd,0,Terminal Deodoro,LECD123,14968.20548083
+467,21043,,Transcarioca,,,regular,dqe8,0,Passarela da Barra,SP805,21043.79504032
+468,31616,,Santa Cruz,,,regular,ds73,1,Senador Camará,926,31616.1518953361
+469,26528,,Internorte,,,frescao,dtsa,1,Ribeira,2343,26528.2214252035
+470,22324,,Internorte,,,regular,dyi4,1,Pavuna,687,22324.4291109269
+471,24002,,MOBI-Rio,,,brt,dyl3,1,Campo Grande,67,24002.1375337318
+472,39786,,Santa Cruz,,,regular,e1rd,1,Padre Miguel,SV391,39786.4333865118
+473,6196,,Intersul,,,regular,e2fc,0,Central,007,6196.11806505038
+474,39468,,MOBI-Rio,,,brt,e4px,0,Terminal Alvorada,10,39468.0764126293
+475,25260,,MOBI-Rio,,,brt,e59t,0,Terminal Gentileza,61,25260.7900536965
+476,25200,,MOBI-Rio,,,brt,e636,1,Terminal Deodoro,60,25200.2966009574
+477,22823,,Internorte,,,regular,e63q,0,Largo do Machado,SN497,22823.3016858766
+478,22082,,Internorte,,,regular,e6kz,0,Méier,SN685,22082.2570206633
+479,32281,,Santa Cruz,,,regular,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,867,32281.9325795549
+480,29667,,Internorte,,,regular,ebg7,0,Bonsucesso,LECD113,29667.8966396389
+481,39241,,Internorte,,,regular,ecoo,1,Pavuna,384,39241.7226819109
+482,18435,,Intersul,,,regular,edf896e9-65bb-4886-8cef-741af48ca811,0,Terminal Gentileza,108,18435.1281999417
+483,39437,,MOBI-Rio,,,brt,eeg0,0,Terminal Alvorada,11,39437.6398989026
+484,78438,,Santa Cruz,,,frescao,efei,0,Carioca,2383,78438.0463255039
+485,21588,,Internorte,,,regular,egs0,0,Candelária,254,21588.41746283
+486,39453,,Internorte,,,regular,eh6x,0,Passeio,SR399,39453.1955365437
+487,24949,,Transcarioca,,,regular,ejp3,0,Saens Peña,636,24949.7592028448
+488,28518,,Internorte,,,regular,elhh,1,Pavuna,665,28518.0986724301
+489,39796,,Internorte,,,regular,elnd,0,Passeio,SN399,39796.5904449263
+490,17598,,Santa Cruz,,,regular,emux,1,Terminal Mato Alto,885,17598.8033301926
+491,50182,,Santa Cruz,,,regular,eq95,1,Bangu,SN393,50182.1897227379
+492,11017,,Santa Cruz,,,regular,erlf,0,Terminal Sulacap,SP803,11017.7615490866
+493,28987,,Internorte,,,regular,esb3,1,Padre Miguel,LECD113,28987.3494106116
+494,9518,,Internorte,,,regular,esdd,1,Metrô Del Castilho,616,9518.37470915458
+495,31606,,Internorte,,,regular,esfq,0,Saens Peña,SVA665,31606.1877275343
+496,24856,,Internorte,,,regular,et6e,0,Bonsucesso,908,24856.0799769279
+497,51691,,Santa Cruz,,,frescao,eteu,1,Campo Grande,2339,51691.2007762687
+498,30388,,MOBI-Rio,,,brt,euhz,1,Santa Cruz,20,30388.4989571367
+499,39147,,Internorte,,,regular,evji,0,Saens Peña,622,39147.6931613154
+500,21892,,MOBI-Rio,,,brt,evqb,1,Terminal Paulo da Portela,35,21892.6656384282
+501,21824,,Transcarioca,,,regular,ewfe,1,Metrô Del Castilho,614,21824.5619672222
+502,22218,,Transcarioca,,,regular,ewxh,0,Recreio dos Bandeirantes,SN954,22218.8309348518
+503,26269,,Transcarioca,,,regular,ex6i,0,Terminal Alvorada,693,26269.4889119968
+504,33205,,Santa Cruz,,,regular,f112,0,Praça da República,SN383,33205.274119608
+505,30262,,Santa Cruz,,,regular,f4a56dcd-12b5-4aff-a189-b76f7c59694e,0,Campo Grande,898,30262.9447932595
+506,72033,,Santa Cruz,,,frescao,f57a,1,Campo Grande,2334,72033.4676961963
+507,23383,,Internorte,,,regular,f6jq,1,Irajá,685,23383.7455609224
+508,45319,,Santa Cruz,,,regular,f72t,1,Bangu,393,45319.6794256652
+509,26311,,Intersul,,,regular,f82p,1,São Conrado,104,26311.9601199995
+510,11948,,Intersul,,,regular,fbej,1,Terminal Gentileza,163,11948.9862057858
+511,15433,,Intersul,,,regular,ffdt,0,Central,100,15433.8325739623
+512,61131,,Santa Cruz,,,frescao,fgso,0,Carioca,2308,61131.8379060007
+513,27871,,Transcarioca,,,regular,fknj,0,Candelária,341,27871.139434853
+514,43479,,Transcarioca,,,regular,fl98,0,Rio Sul,553,43479.7238201963
+515,6208,,Intersul,,,regular,fm9l,0,Castelo,006,6208.5002934528
+516,13502,,Santa Cruz,,,regular,fmqt,0,Terminal Deodoro,764,13502.8032301397
+517,11277,,Intersul,,,regular,fn4w,0,Carioca,217,11277.067796696
+518,18906,,Internorte,,,regular,fnf4,1,Penha (IAPI),630,18906.2607307057
+519,21584,,Intersul,,,regular,fpsr,0,Copacabana,474,21584.1213515553
+520,35210,,Santa Cruz,,,regular,fptc,1,Terminal Magarça,855,35210.6433997142
+521,55250,,Santa Cruz,,,frescao,frp1,1,Vila Kennedy,2803,55250.8782193544
+522,20916,,Intersul,,,regular,fu85,0,Cosme Velho,SN422,20916.6879549365
+523,36932,,Transcarioca,,,regular,fu9d,0,Metrô Del Castilho,613,36932.6119032865
+524,20545,,Santa Cruz,,,regular,fw7x,1,Campo Grande,SN825,20545.2426911495
+525,21696,,Santa Cruz,,,regular,g24g,0,Campo Grande,SN840,21696.983870596
+526,28029,,Internorte,,,regular,g3mz,0,Candelária,328,28029.559600646
+527,22757,,Transcarioca,,,regular,g54y,0,Terminal Alvorada,614,22757.169481441
+528,4581,,Intersul,,,regular,g621,1,Urca,513,4581.82031465255
+529,18482,,Santa Cruz,,,regular,g6hc,0,Santa Cruz,885,18482.5271753985
+530,28537,,Internorte,,,regular,g7s4,0,Praça Tiradentes,SN355,28537.9392630849
+531,20806,,Internorte,,,regular,g91l,0,Castelo,292,20806.5376258625
+532,29898,,Santa Cruz,,,regular,g9zs,0,Metrô Coelho Neto,770,29898.1128725338
+533,69847,,Santa Cruz,,,regular,gaaz,1,Cesarão,388,69847.9809885098
+534,79153,,Santa Cruz,,,frescao,gbda,0,Castelo,2337,79153.1715290669
+535,75089,,Santa Cruz,,,frescao,gbqf,0,Castelo,2335,75089.3837923472
+536,30181,,Transcarioca,,,regular,gdmu,0,Circular,863,30181.0101981423
+537,23873,,Transcarioca,,,regular,gfi4,1,Méier,693,23873.8827697836
+538,19136,,MOBI-Rio,,,brt,ggo7,0,Terminal Alvorada,53,19136.8348692568
+539,9382,,Intersul,,,regular,gigd,0,Terminal Gentileza,SN133,9382.81501998087
+540,35323,,Transcarioca,,,regular,gjm3,0,Terminal Alvorada,SN302,35323.2033177704
+541,19390,,MOBI-Rio,,,brt,gn0s,1,Terminal Sulacap,53,19390.6749179512
+542,18907,,Intersul,,,regular,gnoq,0,Horto,409,18907.7685423408
+543,23960,,MOBI-Rio,,,brt,gq0l,0,Terminal Alvorada,31,23960.2097122397
+544,31682,,MOBI-Rio,,,brt,grp0,1,Pingo D'Água,12,31682.0298123054
+545,5069,,Intersul,,,regular,gs0v,0,Largo do Machado,507,5069.09708219967
+546,16640,,Internorte,,,regular,gt43,0,Terminal Fundão,SV922,16640.0258604823
+547,69063,,Santa Cruz,,,frescao,gwvf,1,Urucânia,2309,69063.4225233526
+548,28537,,Internorte,,,regular,h1hq,0,Praça Tiradentes,355,28537.7597670801
+549,31846,,Internorte,,,regular,h6f6,1,Pavuna,SVB665,31846.1133766821
+550,23732,,Internorte,,,regular,h6yr,1,Circular da Penha,498,23732.8009544036
+551,21672,,Santa Cruz,,,regular,h8wb,1,Jabour,SN803,21672.298731407
+552,12667,,Internorte,,,regular,h8ws,0,Cascadura,778,12667.2692170271
+553,11122,,MOBI-Rio,,,brt,hca3,0,Terminal Gentileza,80,11122.6906105818
+554,33710,,Intersul,,,frescao,hf8v,1,Leblon,2024,33710.6029027843
+555,33057,,Santa Cruz,,,regular,hfpt,0,Marechal Hermes,SN731,33057.3008012098
+556,21138,,Internorte,,,regular,hgai,1,Terminal Fundão,SP635,21138.6408073724
+557,6286,,MOBI-Rio,,,brt,hj1m,1,Terminal Alvorada,22,6286.59272978355
+558,11618,,MOBI-Rio,,,brt,hj4d,1,Penha,80,11618.4069986341
+559,11920,,Santa Cruz,,,regular,hjpx,0,Terminal Campo Grande,LECD120,11920.5778300163
+560,30884,,Santa Cruz,,,regular,hlf7,0,Terminal Campo Grande,SN867,30884.0839211138
+561,14733,,Intersul,,,regular,hq21,1,Metrô General Osório,100,14733.1339923483
+562,24961,,Transcarioca,,,regular,hqu9,0,Saens Peña,SN636,24961.7857579796
+563,42832,,Internorte,,,regular,hqyl,0,Praça da República,SN624,42832.5357743482
+564,22077,,Internorte,,,regular,hrdf,0,Terminal Madureira,LECD111,22077.8622471414
+565,25008,,Internorte,,,regular,hsso,0,Copacabana,455,25008.9072884936
+566,10898,,Santa Cruz,,,regular,ht7o,0,Cabuçu de Baixo,834,10898.2090632901
+567,26583,,Intersul,,,regular,hz72,0,Circular,161,26583.0632462396
+568,32479,,Santa Cruz,,,regular,i074,0,Cascadura,737,32479.2908600053
+569,28245,,Transcarioca,,,regular,i145,1,Cidade de Deus,SN550,28245.0246490515
+570,37095,,Santa Cruz,,,regular,i4pd,1,Campo Grande,SN790,37095.7689050513
+571,25445,,Transcarioca,,,regular,i58u,0,Candelária,SV363,25445.0061736842
+572,11299,,Santa Cruz,,,regular,i62m,0,Campo Grande,830,11299.172872076
+573,18200,,Intersul,,,regular,i94m,1,Vila Isabel,439,18200.4566361382
+574,31553,,Internorte,,,regular,i9c1,1,Penha,SN483,31553.0609687514
+575,17464,,Transcarioca,,,regular,i9sp,0,Jardim América,774,17464.2403756108
+576,21072,,Santa Cruz,,,regular,iijt,0,Terminal Campo Grande,856,21072.4236118229
+577,19421,,Internorte,,,regular,iird,0,Saens Peña,625,19421.3569486303
+578,25104,,MOBI-Rio,,,brt,ik1c,1,Terminal Deodoro,52,25104.5055697628
+579,38692,,MOBI-Rio,,,brt,iksw,1,Santa Cruz,11,38692.5696826267
+580,25207,,MOBI-Rio,,,brt,ilq4,0,Terminal Gentileza,60,25207.5090042078
+581,69582,,Santa Cruz,,,regular,imh1,0,Candelária,SR388,69582.1685368089
+582,28467,,Transcarioca,,,regular,io9a,1,Riocentro,611,28467.924882037
+583,30893,,Santa Cruz,,,regular,ioxb,0,Terminal Campo Grande,867,30893.7376437033
+584,18123,,Internorte,,,regular,ip79,1,Grotão,679,18123.2005372409
+585,74735,,Santa Cruz,,,frescao,iqhf,1,Terminal Campo Grande,2338,74735.0336460025
+586,23786,,Internorte,,,regular,ir41,0,Saens Peña,638,23786.9232350702
+587,52196,,Santa Cruz,,,frescao,is2i,0,Castelo,2339,52196.9765797821
+588,39931,,Internorte,,,regular,itq7,0,Passeio,385,39931.6003721326
+589,28223,,Transcarioca,,,regular,iu4f,1,Cidade de Deus,550,28223.6606905941
+590,6177,,MOBI-Rio,,,brt,ivlc,0,Jardim Oceânico,22,6177.46132459961
+591,22022,,Intersul,,,regular,iy3o,0,Jardim de Alah,426,22022.1641955422
+592,15669,,MOBI-Rio,,,brt,iygd,0,Santa Cruz,17,15669.9742856016
+593,59778,,Santa Cruz,,,frescao,iyt3,1,Cosmos,2308,59778.4896815856
+594,32266,,Santa Cruz,,,regular,iyw2,0,Cascadura,790,32266.558229606
+595,14005,,Internorte,,,regular,j24j,1,Pavuna,778,14005.8238745199
+596,2669,,Transcarioca,,,regular,j2yo,1,Covanca,859,2669.78772429738
+597,25042,,Internorte,,,regular,j3td,0,Bananal,901,25042.7037966959
+598,54359,,Santa Cruz,,,regular,j4qx,0,Candelária,SN397,54359.2351490811
+599,15467,,Intersul,,,regular,j5m2,1,Saens Peña,416,15467.5168394758
+600,40032,,Transcarioca,,,regular,j7v9,1,Jardim Oceânico,343,40032.6001347044
+601,42927,,Santa Cruz,,,regular,jbfa,0,Terminal Deodoro,754,42927.5518086952
+602,56827,,Santa Cruz,,,frescao,je1l,0,Barra da Tijuca,2804,56827.6298366625
+603,29669,,Transcarioca,,,frescao,je2j,1,Vila Valqueire,2345,29669.4306690889
+604,22744,,Internorte,,,regular,jgyw,0,Méier,SVB685,22744.8095678691
+605,17142,,Internorte,,,regular,jk1l,1,Água Santa,249,17142.3295416723
+606,15268,,Internorte,,,regular,jkzk,1,Terminal Deodoro,653,15268.5116931179
+607,26537,,Transcarioca,,,regular,jlpm,0,Rocinha,SPA550,26537.6043765531
+608,22778,,Transcarioca,,,frescao,jm5d,1,Terminal Alvorada,LECD124,22778.8204516012
+609,21394,,Intersul,,,regular,jmn6,0,Caju,SN209,21394.7835589098
+610,24539,,Intersul,,,regular,jmsv,0,Leblon,SN415,24539.3297318323
+611,2921,,Transcarioca,,,regular,jolv,0,Geremário Dantas,859,2921.69279697523
+612,23352,,Intersul,,,regular,jsxt,1,Vila Isabel,432,23352.1400349999
+613,23981,,Transcarioca,,,frescao,juwh,0,Metrô Del Castilho,LECD125,23981.5134541672
+614,32061,,MOBI-Rio,,,brt,jv6a,0,Terminal Alvorada,12,32061.5023017951
+615,22763,,Santa Cruz,,,regular,jyu0,0,Jesuítas,SN825,22763.7071830285
+616,27457,,Transcarioca,,,frescao,jz36,1,Gardênia Azul,2110,27457.6844186296
+617,28065,,Intersul,,,regular,k5v8,0,Terminal Gentileza,SN104,28065.3478512488
+618,27461,,Santa Cruz,,,regular,kb6o,0,Terminal Pingo D'Água,857,27461.1731159123
+619,9091,,Santa Cruz,,,regular,kbaz,1,Paciência,897,9091.29096741112
+620,12642,,Internorte,,,regular,kbnq,0,Terminal Fundão,SPB326,12642.0092147001
+621,27199,,Internorte,,,regular,kco2,1,Ribeira,324,27199.816715862
+622,14355,,Transcarioca,,,regular,kdrb,1,Madureira,SV774,14355.1873321519
+623,39389,,Transcarioca,,,regular,kdut,0,Terminal Gentileza,SN309,39389.7180998042
+624,25375,,MOBI-Rio,,,brt,kf99,0,Terminal Alvorada,25,25375.9055718577
+625,10326,,Santa Cruz,,,regular,kfj9,1,Rio da Prata,836,10326.9973022443
+626,38895,,Transcarioca,,,regular,kgwo,1,Terminal Alvorada,SN309,38895.5278229832
+627,21539,,Intersul,,,regular,kh0u,1,São Conrado,109,21539.5051541405
+628,15972,,Internorte,,,regular,kh8i,1,Pavuna,793,15972.3036445267
+629,25410,,Internorte,,,regular,kk11,0,Castelo,350,25410.0787169789
+630,10233,,Intersul,,,regular,klcy,1,Usina,229,10233.0401884077
+631,29669,,Transcarioca,,,regular,knff,0,Terminal Alvorada,SV692,29669.4811555747
+632,23039,,Santa Cruz,,,regular,kobu,1,Terminal Campo Grande,788,23039.6805244449
+633,73025,,Santa Cruz,,,frescao,kotz,1,Campo Grande,2334,73025.3819020448
+634,57741,,Santa Cruz,,,frescao,kq0s,0,Barra da Tijuca,2803,57741.133335934
+635,22804,,Internorte,,,regular,kq4p,0,Largo do Machado,497,22804.8621437977
+636,39200,,Santa Cruz,,,regular,kqcd,0,Praça da República,SV391,39200.525124448
+637,58821,,Santa Cruz,,,regular,kqe4,1,Sepetiba,757,58821.0540633927
+638,24397,,Intersul,,,regular,kqxr,1,Jacaré,474,24397.6676134405
+639,36364,,Santa Cruz,,,regular,ks4m,1,Terminal Mato Alto,853,36364.7457329586
+640,14065,,MOBI-Rio,,,frescao,kv8q,0,Terminal Gentileza,ESP01,14065.9796154129
+641,26090,,Internorte,,,regular,l0et,1,Bancários,321,26090.5898994504
+642,26124,,Internorte,,,regular,l1ko,0,Bonsucesso,SV908,26124.5957109277
+643,23432,,Internorte,,,regular,l2s8,1,Penha,623,23432.5874798997
+644,27897,,Transcarioca,,,regular,l447,1,Taquara,600,27897.2999851155
+645,22238,,Intersul,,,regular,l6yr,1,Triagem,472,22238.1707566826
+646,31737,,Internorte,,,regular,l8v6,1,Marechal Hermes,SN265,31737.990024107
+647,33057,,Internorte,,,regular,labi,1,Fundão,485,33057.0989535064
+648,76959,,Santa Cruz,,,frescao,lcnf,1,Santa Cruz,2335,76959.8594352734
+649,9311,,Intersul,,,regular,lco9,0,Santo Cristo,013,9311.98278101592
+650,22939,,Intersul,,,regular,ld39,1,Saens Peña,410,22939.0349887273
+651,11618,,MOBI-Rio,,,brt,lfir,1,Penha,80,11618.4069986341
+652,16101,,Internorte,,,regular,lfis,1,Inhaúma,627,16101.1127092148
+653,16579,,Internorte,,,regular,lfjt,0,Saens Peña,627,16579.8422372922
+654,15995,,Santa Cruz,,,regular,lg3u,1,Padre Miguel,LECD123,15995.4423303027
+655,31590,,Transcarioca,,,frescao,ll66,0,Castelo,2111,31590.9951247326
+656,18611,,Internorte,,,regular,llxx,0,Terminal Madureira,779,18611.5398094743
+657,33364,,Transcarioca,,,regular,lpl7,1,Taquara,338,33364.6553587174
+658,26872,,Internorte,,,frescao,lr7l,0,Castelo,2343,26872.4278280403
+659,30741,,MOBI-Rio,,,brt,lueg,0,Salvador Allende,20,30741.0728119763
+660,21486,,MOBI-Rio,,,brt,luyz,0,Jardim Oceânico,18,21486.057853559
+661,26571,,MOBI-Rio,,,brt,lv1l,1,Galeão,42,26571.6510357597
+662,13025,,Intersul,,,regular,lw11,0,Horto,416,13025.7774970112
+663,32757,,Transcarioca,,,regular,lw6k,0,Candelária,380,32757.4365570017
+664,33133,,Internorte,,,regular,lyjg,0,Saens Peña,635,33133.3778562892
+665,23034,,Transcarioca,,,regular,lzmk,0,Circular,651,23034.3442627282
+666,52886,,Transcarioca,,,regular,m138,1,Piabas,554,52886.7250707013
+667,25555,,Transcarioca,,,regular,m3ov,0,Circular,862,25555.8862324511
+668,30165,,Transcarioca,,,regular,m7zt,0,Gávea,SN565,30165.5406356396
+669,27861,,Transcarioca,,,regular,m9eb,1,Taquara,SN600,27861.3513550682
+670,22359,,Transcarioca,,,regular,mcb6,0,Gávea,555,22359.3332420985
+671,19946,,Internorte,,,regular,mcot,0,Castelo,239,19946.7731212343
+672,13521,,Transcarioca,,,regular,md4r,0,Terminal Alvorada,SN880,13521.7282083609
+673,21239,,Transcarioca,,,regular,mfed,0,Barra da Tijuca,SV878,21239.2063885067
+674,25032,,MOBI-Rio,,,brt,mhki,1,Mato Alto,13,25032.7996998918
+675,23956,,Internorte,,,regular,mi84,0,Maré,SN919,23956.4115401667
+676,33768,,Transcarioca,,,regular,mir4,1,Vargem Grande,613,33768.0890651212
+677,26452,,Internorte,,,regular,mirr,1,Bancários,326,26452.3674282437
+678,15610,,MOBI-Rio,,,brt,mji6,1,Vigário Geral - Praça Dois,71,15610.5979052588
+679,25143,,MOBI-Rio,,,brt,mqyb,0,Terminal Alvorada,13,25143.228831633
+680,17603,,Santa Cruz,,,regular,mr7m,1,Terminal Mato Alto,SN885,17603.472393164
+681,14384,,Santa Cruz,,,regular,mrg9,1,Jesuítas,807,14384.587868753
+682,33578,,Santa Cruz,,,regular,msiy,0,Cascadura,SN790,33578.5352893361
+683,36608,,Santa Cruz,,,regular,mtwu,1,Terminal Mato Alto,SV853,36608.6979902161
+684,23089,,Santa Cruz,,,regular,muj7,0,Terminal Deodoro,798,23089.0817605033
+685,31465,,Internorte,,,regular,mveb,1,Pavuna,945,31465.5003120523
+686,31581,,Transcarioca,,,regular,mvvp,0,Castelo,306,31581.6199241076
+687,28043,,Internorte,,,regular,mwml,0,General Osório,484,28043.7297225591
+688,10778,,Intersul,,,regular,mx00,0,Candelária,220,10778.8417323298
+689,24016,,Transcarioca,,,regular,mxko,1,Terminal Taquara,881,24016.903533758
+690,25729,,Transcarioca,,,regular,n2a4,0,Praça da República,371,25729.2154971651
+691,35535,,Transcarioca,,,regular,n2cd,0,Rio Sul,SP553,35535.0321977826
+692,12090,,Internorte,,,regular,n2lt,1,Ribeira,SP324,12090.5276572053
+693,22385,,Santa Cruz,,,regular,n2uk,0,Madureira,SV777,22385.3131702868
+694,57649,,Transcarioca,,,regular,n371,0,Rio Sul,SN554,57649.1541557522
+695,13857,,Santa Cruz,,,regular,n5hi,1,Sepetiba,870,13857.0836071571
+696,20924,,Internorte,,,regular,n5yp,1,Penha,SN497,20924.5602856817
+697,20913,,Intersul,,,regular,n6im,0,Cosme Velho,422,20913.8202730551
+698,19784,,MOBI-Rio,,,brt,n6ku,1,Terminal Paulo da Portela,35,19784.3328336158
+699,35972,,Internorte,,,regular,n76x,0,Castelo,378,35972.1141976129
+700,16040,,Transcarioca,,,regular,n7a5,1,Madureira,774,16040.198433829
+701,6177,,MOBI-Rio,,,brt,n7of,0,Jardim Oceânico,22,6177.46132459961
+702,14107,,Santa Cruz,,,regular,n9x4,1,Catiri,764,14107.5129445826
+703,12533,,Intersul,,,regular,nasu,0,Urca,107,12533.7453991805
+704,25153,,MOBI-Rio,,,brt,nd3r,1,Terminal Deodoro,61,25153.4061114602
+705,36370,,Transcarioca,,,regular,ndqy,0,Candelária,352,36370.1766381696
+706,24796,,Intersul,,,regular,ngt0,0,Gávea,435,24796.3760324704
+707,18607,,Internorte,,,regular,nh5h,1,Méier,688,18607.9114208312
+708,21828,,Transcarioca,,,frescao,nh83,0,Metrô Del Castilho,LECD124,21828.8058379695
+709,18803,,Intersul,,,regular,nnxa,0,Siqueira Campos,SN433,18803.3277361552
+710,19620,,Intersul,,,regular,no3u,1,Meier,275,19620.1590227124
+711,18432,,Santa Cruz,,,regular,noc4,1,Terminal Campo Grande,LECD121,18432.2475437813
+712,25618,,Intersul,,,regular,np2t,1,Jacaré,SV474,25618.9616472661
+713,33651,,Internorte,,,regular,npf6,1,Irajá,296,33651.0731123537
+714,52707,,Santa Cruz,,,regular,nq9r,0,Candelária,SR397,52707.8389046979
+715,29072,,Internorte,,,regular,ns9s,1,Pavuna,669,29072.2441065595
+716,13178,,Intersul,,,regular,nxmk,0,Alto Gávea,SV112,13178.5519197349
+717,42006,,Transcarioca,,,regular,nyir,0,Candelária,343,42006.6638966141
+718,13348,,Internorte,,,regular,o0gw,0,Terminal Fundão,SP324,13348.7038526158
+719,31659,,Internorte,,,frescao,o0it,0,Castelo,2305,31659.8010969576
+720,18013,,Transcarioca,,,regular,o0sw,0,Jardim América,SV774,18013.555984713
+721,36322,,Internorte,,,regular,o19c,1,Pavuna,SN399,36322.0946247948
+722,23464,,MOBI-Rio,,,brt,o3ss,0,Salvador Allende,19,23464.4519607643
+723,13523,,Transcarioca,,,regular,o43a,1,Tijuquinha,SPB550,13523.605208291
+724,41852,,Intersul,,,regular,o4ff,0,São Conrado,181,41852.5296973151
+725,31493,,Internorte,,,regular,o56g,0,Castelo,349,31493.5169180028
+726,70220,,Santa Cruz,,,frescao,o5oj,1,Cesarão,2303,70220.7623180861
+727,6373,,Intersul,,,regular,o7sz,0,Cosme Velho,117,6373.72163012226
+728,12332,,Santa Cruz,,,regular,o9oj,1,Cantagalo,LECD120,12332.9119778996
+729,16036,,Intersul,,,regular,ocqg,0,Leme,538,16036.3075373032
+730,34103,,Internorte,,,regular,ohhz,1,Honório Gurgel,SR362,34103.3786421647
+731,78953,,Santa Cruz,,,frescao,ohix,1,Sepetiba,2383,78953.2197096766
+732,39437,,MOBI-Rio,,,brt,oi19,0,Terminal Alvorada,11,39437.6398989026
+733,24549,,Santa Cruz,,,regular,ojdq,0,Cascadura,SN794,24549.3315978447
+734,16818,,Santa Cruz,,,regular,omtw,0,Terminal Deodoro,SP389,16818.3131581164
+735,27674,,Internorte,,,regular,on6n,1,Irajá,350,27674.0222327569
+736,30164,,Transcarioca,,,regular,ooka,0,Gávea,565,30164.5170503286
+737,21271,,Transcarioca,,,regular,op8l,1,Cascadura,785,21271.6527785522
+738,39526,,Internorte,,,regular,or3g,0,Saens Peña,621,39526.9555225307
+739,19319,,Internorte,,,regular,oreq,1,Bonsucesso,SVB901,19319.389592457
+740,26884,,Internorte,,,regular,oscy,1,Ribeira,325,26884.8285464408
+741,20090,,Transcarioca,,,regular,owey,0,Cidade de Deus,691,20090.8070878975
+742,19418,,Internorte,,,regular,owig,0,Méier,687,19418.6608076193
+743,29833,,Internorte,,,regular,owpb,0,Castelo,296,29833.4435663944
+744,41409,,Internorte,,,regular,oyun,0,Passeio,384,41409.2979428332
+745,30354,,Transcarioca,,,regular,ozzj,0,Gávea,550,30354.3161609956
+746,26243,,Internorte,,,regular,p500,0,General Osório,SPB483,26243.8604045153
+747,21372,,Santa Cruz,,,regular,p9es,0,Cascadura,794,21372.3877299577
+748,16170,,Internorte,,,regular,pbqn,0,Méier,679,16170.7886515513
+749,5876,,Intersul,,,regular,pcm0,1,Paula Matos,014,5876.02860398352
+750,23336,,Internorte,,,regular,pcu3,0,Terminal Fundão,LECD118,23336.9975898589
+751,54898,,Santa Cruz,,,frescao,pdyo,1,Bangu,2804,54898.6690563009
+752,11447,,Intersul,,,regular,pgdp,0,Candelária,210,11447.2518237188
+753,60324,,Santa Cruz,,,regular,pi3q,0,Metrô Coelho Neto,757,60324.4872988138
+754,15211,,MOBI-Rio,,,brt,pjdn,0,Madureira - Manacéia,42,15211.4942310377
+755,35989,,Transcarioca,,,regular,pjln,1,Terminal Alvorada,309,35989.8394934268
+756,30022,,Internorte,,,regular,plmb,1,Pavuna,SVA665,30022.8440614355
+757,27330,,Internorte,,,regular,pp88,0,Candelária,324,27330.8043074178
+758,22316,,Internorte,,,regular,ptnt,0,Castelo,238,22316.3839805499
+759,30115,,Internorte,,,regular,pttw,0,Saens Peña,629,30115.971995399
+760,11122,,MOBI-Rio,,,brt,pxc0,0,Terminal Gentileza,80,11122.6906105818
+761,15373,,MOBI-Rio,,,brt,pxw5,0,Terminal Gentileza,71,15373.8890902992
+762,14702,,Internorte,,,regular,pxyb,0,Terminal Fundão,616,14702.4158643247
+763,20255,,Transcarioca,,,regular,pzbe,0,Terminal Alvorada,881,20255.7698148738
+764,8481,,Internorte,,,regular,pzn6,1,Bancários,SV921,8481.66747825709
+765,7698,,Internorte,,,regular,pzsi,0,Ribeira,921,7698.53267711347
+766,23202,,Santa Cruz,,,regular,q3tw,0,Terminal Deodoro,796,23202.8748414249
+767,67811,,Santa Cruz,,,frescao,q42g,0,Carioca,2309,67811.0855175131
+768,32565,,Transcarioca,,,regular,q4sb,0,Rio Sul,552,32565.879488596
+769,38991,,Internorte,,,regular,qd4x,0,Candelária,SR386,38991.9607595594
+770,29408,,Internorte,,,regular,qe24,1,Fundão,486,29408.8878462728
+771,35961,,MOBI-Rio,,,brt,qga2,1,Terminal Curral Falso,15,35961.0290808083
+772,21237,,Internorte,,,regular,qhyb,0,Largo do Machado,498,21237.0295253396
+773,74599,,Santa Cruz,,,frescao,qo22,1,Pedra de Guaratiba,2381,74599.958249116
+774,24848,,Intersul,,,regular,qppd,0,Copacabana,SV474,24848.010228182
+775,28802,,Santa Cruz,,,regular,qrd8,1,Campo Grande,771,28802.1673196149
+776,20612,,Transcarioca,,,regular,qsdk,0,Rio Comprido,607,20612.7144802418
+777,7635,,Transcarioca,,,regular,qtsf,0,Terminal Taquara,SV831,7635.39598578479
+778,20811,,Internorte,,,regular,qtz4,1,Penha (Grotão),313,20811.6221996976
+779,24073,,Internorte,,,regular,quyt,0,Bonsucesso,928,24073.575954413
+780,28234,,Transcarioca,,,regular,qyd7,1,Praça Seca,371,28234.1284620732
+781,40825,,Transcarioca,,,regular,qz86,1,Riocentro,SN368,40825.5458317466
+782,29029,,MOBI-Rio,,,brt,qzec,0,Terminal Alvorada,16,29029.4219957924
+783,56245,,Santa Cruz,,,regular,qzgf,1,Terminal Campo Grande,SN397,56245.8168135236
+784,24349,,Santa Cruz,,,regular,r19s,0,Terminal Deodoro,788,24349.3239030593
+785,30669,,Transcarioca,,,frescao,r2g7,0,Castelo,2112,30669.6730857066
+786,29572,,Santa Cruz,,,regular,r2mn,0,Metrô Coelho Neto,771,29572.3398862651
+787,21679,,Internorte,,,regular,r4m5,0,General Osório,SPA483,21679.3392237063
+788,19003,,Internorte,,,regular,r51k,0,Terminal Fundão,LECD117,19003.4204602399
+789,40709,,Internorte,,,regular,r6y4,0,Passeio,SV384,40709.5934442274
+790,19643,,MOBI-Rio,,,brt,r7qw,1,Terminal Paulo da Portela,41,19643.3832183201
+791,20187,,Internorte,,,regular,r8oy,1,Olaria,625,20187.5760688472
+792,27748,,Transcarioca,,,regular,r9cs,1,Vila Valqueire,SV363,27748.6426394739
+793,27288,,Transcarioca,,,regular,raiu,0,Pontal,SN810,27288.9736262848
+794,19725,,MOBI-Rio,,,brt,rdr3,1,Terminal Paulo da Portela,40,19725.2674003726
+795,34269,,Internorte,,,regular,rdsw,0,Saens Peña,665,34269.7470424617
+796,37637,,Transcarioca,,,regular,rfpb,0,Candelária,SN368,37637.8095855433
+797,33322,,Santa Cruz,,,regular,rh14,0,Cascadura,SV790,33322.0283824449
+798,24157,,MOBI-Rio,,,brt,ripf,1,Terminal Deodoro,51,24157.0274593468
+799,17142,,Intersul,,,regular,rire,0,Central,105,17142.7269463589
+800,16398,,Internorte,,,regular,rl3c,0,Terminal Sulacap,793,16398.1368636828
+801,19732,,Internorte,,,regular,rp0h,0,Praça Tiradentes,313,19732.2955135704
+802,22590,,MOBI-Rio,,,brt,rr22,0,Terminal Recreio,51,22590.0257322084
+803,38261,,Internorte,,,regular,rsza,1,Anchieta,SR386,38261.1118845364
+804,17693,,Internorte,,,regular,rux8,1,Metrô Pavuna,SN779,17693.4393011609
+805,25889,,Transcarioca,,,regular,s14y,0,Circular,652,25889.1662718759
+806,22901,,Internorte,,,regular,s54t,0,Pavuna,688,22901.696753936
+807,75823,,Santa Cruz,,,frescao,s6bw,1,Terminal Campo Grande,2338,75823.8436150908
+808,8774,,Santa Cruz,,,regular,s7hi,0,Bangu,819,8774.6447861198
+809,8060,,Intersul,,,regular,s7v5,0,Cosme Velho,165,8060.13942568708
+810,11717,,Santa Cruz,,,regular,s888,1,Paciência,842,11717.6383902686
+811,2709,,Intersul,,,regular,s8x3,1,Saens Peña,626,2709.8847817116
+812,7325,,Internorte,,,regular,sapl,0,Nova América,628,7325.25916922149
+813,28077,,Intersul,,,regular,sc8o,0,Terminal Gentileza,104,28077.9137151384
+814,16851,,MOBI-Rio,,,brt,sgno,0,Curral Falso,28,16851.6624107171
+815,40450,,Santa Cruz,,,regular,sjnn,0,Candelária,369,40450.492182131
+816,16982,,Santa Cruz,,,regular,snbu,0,Cesarão,871,16982.4137849258
+817,27689,,Internorte,,,regular,so3z,1,Abolição,457,27689.7735855094
+818,75677,,Santa Cruz,,,frescao,sqcl,0,Castelo,2335,75677.7367309467
+819,36013,,Transcarioca,,,regular,srir,1,Terminal Gentileza,302,36013.2395081866
+820,19291,,Intersul,,,regular,sw2e,1,Terminal Gentileza,LECD110,19291.2000638373
+821,13077,,Santa Cruz,,,regular,sz5w,0,Campo Grande,868,13077.9991991252
+822,13247,,Internorte,,,regular,sz6e,0,Vista Alegre,950,13247.0369286255
+823,21549,,Internorte,,,regular,t10v,1,Penha,SN312,21549.7689386649
+824,10554,,Intersul,,,regular,t1t4,1,Usina,220,10554.3264870016
+825,33345,,Transcarioca,,,regular,t5qp,1,Vila Valqueire,SN363,33345.750143962
+826,13362,,Intersul,,,regular,t61v,0,São Conrado,448,13362.294594223
+827,31743,,Internorte,,,regular,t9rs,1,Marechal Hermes,265,31743.2422332601
+828,36281,,MOBI-Rio,,,brt,tbpx,0,Terminal Alvorada,15,36281.301618084
+829,17974,,Transcarioca,,,regular,tbv0,1,Méier,691,17974.9332851283
+830,33955,,Santa Cruz,,,regular,tc4u,0,Terminal Deodoro,855,33955.726403306
+831,7003,,Intersul,,,regular,tdv7,1,Silvestre,007,7003.42753939436
+832,16312,,Transcarioca,,,regular,tffm,1,Metrô Del Castilho,610,16312.9548168774
+833,24026,,Intersul,,,regular,tggb,1,Usina,426,24026.1200583327
+834,19889,,Transcarioca,,,regular,tgk4,0,Vargem Grande,SP810,19889.8613381736
+835,20926,,Internorte,,,regular,thqu,1,Penha,497,20926.3448084492
+836,11902,,Transcarioca,,,regular,tmtr,1,Terminal Deodoro,783,11902.4145032767
+837,39843,,Internorte,,,regular,tmul,1,Pavuna,SV384,39843.805875641
+838,8262,,Internorte,,,regular,to6s,1,Bancários,921,8262.9601067975
+839,29292,,Transcarioca,,,regular,toav,1,Vila Valqueire,363,29292.8531850416
+840,4658,,Intersul,,,regular,tpq2,0,Metrô Saens Peña,608,4658.21286436485
+841,24307,,Internorte,,,regular,tpyl,0,Candelária,277,24307.5060189615
+842,35557,,Internorte,,,regular,trcm,0,Praça da Bandeira,624,35557.8125187806
+843,18861,,Internorte,,,regular,ts8r,1,Metrô Pavuna,LECD111,18861.0479320983
+844,4822,,Intersul,,,regular,ttpq,1,Usina,603,4822.42445317316
+845,16639,,Intersul,,,regular,tu4h,1,Jardim de Alah,108,16639.4071742615
+846,10755,,Intersul,,,regular,twhu,1,Caju,210,10755.3494117268
+847,10589,,Transcarioca,,,regular,twss,0,Tanque,932,10589.2317724889
+848,30398,,Internorte,,,regular,txxp,0,General Osório,SN483,30398.6534038322
+849,74060,,Santa Cruz,,,frescao,tz7w,0,Castelo,2381,74060.0933116543
+850,28670,,Internorte,,,regular,tzpe,1,Pavuna,SV669,28670.4009417642
+851,8657,,Intersul,,,regular,u0s0,1,Terminal Gentileza,165,8657.71427271254
+852,32426,,MOBI-Rio,,,brt,u0sq,0,Terminal Recreio,14,32426.0092184038
+853,19056,,Transcarioca,,,regular,u2cv,0,Central,SP309,19056.8230705175
+854,24302,,Transcarioca,,,regular,u35l,0,Madureira,940,24302.582579032
+855,33679,,Internorte,,,regular,u3rq,0,Castelo,298,33679.8184068532
+856,18403,,Intersul,,,regular,u3yn,1,Vila Isabel,SN433,18403.6141137437
+857,32151,,Internorte,,,regular,u57a,0,Prado Júnior,492,32151.0001875364
+858,22078,,Internorte,,,regular,u6d2,0,Méier,685,22078.7964590403
+859,28973,,Santa Cruz,,,regular,u9cp,0,Terminal Pingo D'Água,SN857,28973.2881497034
+860,24694,,Intersul,,,regular,ua78,0,Gávea,432,24694.6842261345
+861,5636,,Intersul,,,regular,uckl,1,Grajaú,608,5636.3282484312
+862,11291,,Internorte,,,regular,udda,1,Bancários,SPB326,11291.0927437849
+863,26578,,Internorte,,,regular,udtw,0,Candelária,326,26578.0079453229
+864,30324,,Transcarioca,,,regular,udwv,0,Gávea,SN550,30324.8174834071
+865,21327,,Internorte,,,regular,ue02,1,Irajá,629,21327.3530534978
+866,23052,,Intersul,,,regular,ugt3,1,Metrô Botafogo,548,23052.02096284
+867,5431,,Intersul,,,regular,uhal,0,Castelo,014,5431.95491817196
+868,21239,,Transcarioca,,,regular,uhhm,0,Barra da Tijuca,SN878,21239.4466441872
+869,28669,,Internorte,,,regular,uk1b,1,Jardim América,342,28669.980093642
+870,26148,,Transcarioca,,,regular,ule3,1,Terminal Tanque,SV878,26148.659183452
+871,35998,,Transcarioca,,,regular,ulor,1,Terminal Gentileza,SN302,35998.5377449041
+872,17630,,Transcarioca,,,regular,updj,1,Rio das Pedras,SN861,17630.6209477683
+873,23364,,Intersul,,,regular,uqnq,0,Leblon,443,23364.3823987227
+874,44824,,Santa Cruz,,,regular,uth8,0,Candelária,SN393,44824.4892615187
+875,18696,,Internorte,,,regular,utu7,1,Tubiacanga,SV922,18696.8985268738
+876,28031,,Internorte,,,regular,uu8v,0,Castelo,327,28031.1899473102
+877,9487,,Internorte,,,regular,uueh,1,Penha,628,9487.95259926966
+878,26279,,Internorte,,,regular,uuob,0,Bangu,LECD112,26279.0024355629
+879,23955,,Santa Cruz,,,regular,uuxm,0,Campo Grande,LECD109,23955.2759538215
+880,30361,,Internorte,,,regular,uxpb,1,Abolição,SN457,30361.0095379717
+881,27033,,Transcarioca,,,regular,v1b9,1,Méier,SV692,27033.9444924721
+882,37792,,Internorte,,,regular,v25v,1,Pavuna,SR399,37792.6530530505
+883,38617,,MOBI-Rio,,,brt,v2bf,1,Santa Cruz,10,38617.6548034012
+884,19189,,Internorte,,,regular,v2mp,1,Olaria,312,19189.0848039544
+885,26735,,Internorte,,,regular,v2xj,0,Candelária,329,26735.0795878274
+886,26071,,Santa Cruz,,,regular,v3g0,1,Barra de Guaratiba,SV899,26071.206334092
+887,28895,,Transcarioca,,,regular,v5ag,0,Saens Peña,600,28895.543125429
+888,41245,,Transcarioca,,,regular,v86l,1,Recreio dos Bandeirantes,553,41245.8722885468
+889,23578,,Transcarioca,,,regular,vajz,1,Merck,SN636,23578.4464069586
+890,32402,,Internorte,,,regular,vb1g,0,Castelo,342,32402.7133390138
+891,17814,,Intersul,,,regular,vb4w,0,General Osório,LECD110,17814.3141171678
+892,24854,,Internorte,,,regular,vc79,0,Bonsucesso,SN908,24854.0501561425
+893,35888,,Internorte,,,regular,vdjk,1,Ribeira,SN324,35888.7906906642
+894,4820,,Intersul,,,regular,vgv9,0,Botafogo,513,4820.79714137847
+895,29082,,Transcarioca,,,regular,vhcw,1,Praça Seca,306,29082.3578227577
+896,22777,,Santa Cruz,,,regular,vhm4,0,Circular,741,22777.1714781122
+897,38306,,Internorte,,,regular,vibz,1,Anchieta,386,38306.9852222611
+898,22032,,Internorte,,,regular,vjqf,0,Candelária,311,22032.7200357984
+899,29107,,Internorte,,,regular,vofu,1,Madureira,355,29107.6294667368
+900,33478,,Transcarioca,,,frescao,voyc,1,Taquara,2112,33478.3314937616
+901,21257,,Internorte,,,regular,vr31,0,Terminal Madureira,SN779,21257.7371064878
+902,8051,,Intersul,,,regular,vth5,1,Paula Matos,013,8051.39901115787
+903,23902,,Transcarioca,,,frescao,vtie,0,Castelo,2114,23902.1207167365
+904,32103,,Transcarioca,,,regular,vw93,1,Gardênia Azul,SN353,32103.9693234129
+905,11369,,Transcarioca,,,regular,vy32,1,Terminal Alvorada,805,11369.1921084203
+906,26417,,Internorte,,,regular,vz7o,1,Bonsucesso,901,26417.0804775663
+907,18225,,Internorte,,,regular,w0m5,0,Carioca,249,18225.7186558402
+908,9619,,Santa Cruz,,,regular,w20q,0,Circular,SN848,9619.7037014654
+909,10862,,Santa Cruz,,,regular,w3e5,1,Carobinha,826,10862.5456755835
+910,22083,,Santa Cruz,,,regular,w3md,1,São Fernando,SN840,22083.4703835905
+911,9981,,MOBI-Rio,,,brt,w3rb,0,Terminal Gentileza,90,9981.25905948293
+912,9695,,Internorte,,,regular,w4l8,0,Ribeira,SV921,9695.30030942692
+913,32927,,Internorte,,,regular,w5i6,0,Candelária,SN324,32927.2607564768
+914,52886,,Transcarioca,,,regular,w7yl,1,Piabas,SN554,52886.3320576442
+915,74352,,Santa Cruz,,,frescao,w918,0,Castelo,2334,74352.1340342138
+916,25233,,Internorte,,,frescao,w98c,0,Castelo,2344,25233.9547507364
+917,26453,,Transcarioca,,,regular,wf1d,0,Candelária,363,26453.7295907017
+918,32027,,Transcarioca,,,regular,wg7g,0,Terminal Gentileza,353,32027.9823893853
+919,23519,,MOBI-Rio,,,brt,wh45,0,Terminal Deodoro,67,23519.3038023756
+920,24749,,Santa Cruz,,,regular,wk5x,0,Terminal Campo Grande,SN884,24749.3540021565
+921,21971,,Internorte,,,regular,wkn5,1,Terminal Deodoro,SN908,21971.3690377542
+922,10649,,Transcarioca,,,regular,womw,1,Rio das Pedras,SN880,10649.6869794435
+923,27074,,Intersul,,,regular,wpd1,1,Usina,415,27074.6121716171
+924,26446,,Internorte,,,regular,wqyu,0,Copacabana,457,26446.5530831212
+925,18902,,Intersul,,,regular,wrbl,1,Saens Peña,409,18902.367396853
+926,6691,,Intersul,,,regular,wu1v,1,Silvestre,006,6691.17311602678
+927,27340,,Internorte,,,regular,wv6w,1,Bancários,329,27340.9881845084
+928,13527,,Internorte,,,regular,wv94,0,Cascadura,721,13527.8131738857
+929,29112,,Internorte,,,regular,wwp0,0,Castelo,323,29112.5200025607
+930,27274,,Internorte,,,regular,wyq4,0,Engenho da Rainha,LECD115,27274.0924936075
+931,34012,,Internorte,,,regular,x0c0,1,Jardim América,639,34012.5499743276
+932,27652,,Internorte,,,frescao,x0qr,0,Castelo,2342,27652.0217368266
+933,30742,,Internorte,,,regular,x5m3,1,Rocha Miranda,711,30742.7238182838
+934,34304,,Transcarioca,,,regular,x8eo,0,Terminal Alvorada,955,34304.0566472445
+935,29146,,Internorte,,,regular,xd0a,1,Metrô Pavuna,LECD112,29146.0299431867
+936,24111,,Intersul,,,regular,xea3,0,Circular,460,24111.0013368818
+937,14018,,MOBI-Rio,,,brt,xh8z,0,Jardim Oceânico,50,14018.5092261865
+938,19743,,Intersul,,,regular,xhdq,1,Rocinha,538,19743.2649551152
+939,18979,,Internorte,,,regular,xj7m,0,Saens Peña,SP635,18979.7224903553
+940,29077,,Transcarioca,,,frescao,xk9c,1,Praça Seca,2111,29077.9295577494
+941,28937,,Transcarioca,,,regular,xl90,0,Saens Peña,SN600,28937.0298137193
+942,7649,,Santa Cruz,,,regular,xnca,0,Terminal Pingo D'Água,897,7649.14699203251
+943,50446,,Santa Cruz,,,regular,xnjt,1,Terminal Campo Grande,SR397,50446.9520852794
+944,28206,,Internorte,,,regular,xopn,1,Irajá,SVA685,28206.2273936989
+945,15742,,Transcarioca,,,regular,xqdu,0,Gávea,SPB550,15742.9674185577
+946,10181,,Transcarioca,,,regular,xrka,1,Cascadura,712,10181.2398105303
+947,24721,,Internorte,,,regular,xux8,0,Fundão,663,24721.0608254065
+948,20331,,Internorte,,,regular,y3kj,0,Bananal,SVB901,20331.2834320888
+949,34146,,Internorte,,,regular,ya62,1,Honório Gurgel,362,34146.659593155
+950,32297,,Intersul,,,regular,yfk2,1,Méier,SN474,32297.5242705375
+951,24093,,MOBI-Rio,,,brt,yfz0,1,Vicente de Carvalho,31,24093.9825208343
+952,21524,,Transcarioca,,,regular,ygz1,1,Rio das Pedras,555,21524.3077011175
+953,24992,,MOBI-Rio,,,brt,yi6q,1,Mato Alto,25,24992.3821178591
+954,8392,,Santa Cruz,,,regular,yiae,1,Terminal Campo Grande,834,8392.92825423858
+955,40197,,Internorte,,,regular,yjgy,0,Cidade Universitária,945,40197.3007521691
+956,26203,,Santa Cruz,,,regular,yjja,1,Sepetiba,SN884,26203.9356404435
+957,18855,,Internorte,,,regular,ylca,0,Leblon,SP404,18855.9468858723
+958,11337,,Santa Cruz,,,regular,yni7,1,Campo Grande,841,11337.6667450978
+959,19665,,MOBI-Rio,,,brt,ypaj,0,Terminal Recreio,41,19665.2336543219
+960,25355,,Santa Cruz,,,regular,yq3s,1,Jabour,SN794,25355.1867703967
+961,29018,,Internorte,,,regular,yq9b,0,Castelo,265,29018.7558881564
+962,9091,,Santa Cruz,,,regular,yqse,0,Terminal Campo Grande,836,9091.62601217334
+963,47084,,Santa Cruz,,,frescao,yr13,0,Candelária,2310,47084.2992171894
+964,80242,,Santa Cruz,,,frescao,yszc,1,Santa Cruz,2337,80242.7983528693
+965,23248,,Intersul,,,regular,yvkv,0,Terminal Alvorada,548,23248.8997447838
+966,29032,,Internorte,,,regular,yyzu,0,General Osório,485,29032.5060501463
+967,22855,,Intersul,,,regular,z1hi,1,Grajaú,SN422,22855.0450308983
+968,17620,,Santa Cruz,,,regular,z1vr,0,Bangu,812,17620.5012091296
+969,31373,,Santa Cruz,,,regular,z4eg,0,Terminal Mato Alto,872,31373.1389781989
+970,15588,,Internorte,,,regular,z4mz,0,Terminal Deodoro,SP795,15588.9925876227
+971,16805,,Transcarioca,,,regular,z6mq,1,Jardim América,775,16805.5552907286
+972,34280,,Internorte,,,regular,z6z2,0,Praia do Dendê,SN696,34280.1213001525
+973,26552,,Intersul,,,regular,z76o,0,Circular,461,26552.6213286364
+974,26306,,Intersul,,,regular,za5f,1,São Conrado,SN104,26306.5898526687
+975,11766,,Internorte,,,regular,zaiq,0,Terminal Fundão,SP329,11766.9034942845
+976,25234,,Intersul,,,regular,zax1,0,Santo Cristo,109,25234.2051487005
+977,32607,,Internorte,,,regular,zb0m,1,Acari,298,32607.704985646
+978,30826,,Internorte,,,regular,zbau,0,Praia do Dendê,696,30826.4140486325
+979,22134,,Internorte,,,regular,zfaz,0,Engenho Novo,650,22134.5020260906
+980,69786,,Santa Cruz,,,regular,zjbd,1,Cesarão,SR388,69786.7575021352
+981,25200,,MOBI-Rio,,,brt,zk7r,1,Terminal Deodoro,60,25200.2966009574
+982,17605,,Intersul,,,regular,zn30,0,Leblon,439,17605.7599164872
+983,18518,,Santa Cruz,,,regular,zn9t,1,Largo do Mendanha,812,18518.1038288913
+984,21055,,Transcarioca,,,regular,znd4,1,Terminal Taquara,954,21055.831024485
+985,10889,,Santa Cruz,,,regular,zppc,0,Campo Grande,842,10889.4298187857
+986,18819,,Intersul,,,regular,zr3e,0,Siqueira Campos,433,18819.8386822822
+987,22780,,Transcarioca,,,frescao,zrt9,1,Freguesia,2114,22780.9769870796
+988,15468,,Intersul,,,regular,zsg4,0,Urca,167,15468.5945721559
+989,10374,,Transcarioca,,,regular,ztj0,0,Praça Seca,783,10374.5018923212

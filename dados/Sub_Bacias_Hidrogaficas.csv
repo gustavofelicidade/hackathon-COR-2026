@@ -1,0 +1,56 @@
+﻿objectid,shi_cd,shi_nm,shi_nm_macro,shi_version,shi_ar,shape_Length,shape_Area
+1,1, ,Água,1,861.5442,49512.9200907567,8615465.3471094
+2,2,Ilha de Paquetá,Sistemas Insulares da Baía de Guanabara,1,119.361,8800.32909042949,1193358.61586159
+3,5,Micro bacia da Praia Grande,Sistemas Insulares da Baía de Guanabara,1,93.7447,5480.20458723995,937392.091757671
+4,6,Micro bacia do Saco do Pinhão,Sistemas Insulares da Baía de Guanabara,1,105.1797,9192.12389224261,1051677.99731856
+5,7,Micro bacia do Saco do Valente,Sistemas Insulares da Baía de Guanabara,1,52.5681,3331.64857280107,525660.341664547
+6,8,Micro bacia do Canal dos Bancários,Sistemas Insulares da Baía de Guanabara,1,266.5386,10658.3043384129,2665205.79598532
+7,9,Micro bacia do Galeão,Sistemas Insulares da Baía de Guanabara,1,1479.2928,21098.3129212274,14792448.1096192
+8,10,Micro bacia da Praia da Guanabara,Sistemas Insulares da Baía de Guanabara,1,118.7762,5873.29707792648,1187679.5392321
+9,11,Micro bacia do Canal da Portuguesa,Sistemas Insulares da Baía de Guanabara,1,296.8043,8150.17049443377,2967995.09775753
+10,12,Micro bacia de Cocotá/Pitangueiras/Zumbi/Ribeira,Sistemas Insulares da Baía de Guanabara,1,267.411,12575.4056109662,2673893.81214655
+11,13,Micro bacia do Rio Jequiá,Sistemas Insulares da Baía de Guanabara,1,389.4498,12467.205986097,3894398.93630128
+12,14,Micro bacia da Praia de São Bento,Sistemas Insulares da Baía de Guanabara,1,306.605,8465.17137011081,3065982.29374931
+13,15,Micro bacia do Jardim Guanabara,Sistemas Insulares da Baía de Guanabara,1,218.4361,11999.1535288152,2184078.71892833
+14,17,Ilha do Fundão,Sistemas Insulares da Baía de Guanabara,1,466.3768,20246.4857698343,4663052.66295634
+15,18,Sub bacia Secundária do Rio da Prata do Mendanha,Baía de Sepetiba,1,7684.4851,42905.0268121595,61790624.8157997
+16,19,Sub bacia Secundária do Rio Campinho,Baía de Sepetiba,1,4514.4446,38653.5313937522,45144407.4265356
+17,20,Sub bacia Secundária do Rio Cação Vermelho,Baía de Sepetiba,1,14366.2881,60278.2219002025,143662345.318837
+18,21,Sub bacia do Rio Piraquê/Cabuçu,Baía de Sepetiba,1,10967.656,62636.4426847323,109676615.102401
+19,22,Sub bacia do Rio do Ponto,Baía de Sepetiba,1,2897.6884,29239.0313188574,28976592.8776437
+20,23,Sub bacia do Rio Portinho,Baía de Sepetiba,1,4725.2492,42432.2048798904,47252414.2118063
+21,24,Sub bacia do Rio Piracão,Baía de Sepetiba,1,1781.6529,18925.3371862568,17816512.1660108
+22,26,Sub bacia do Arroio Fundo/Rio Grande,Lagoas Oceânicas,1,5665.3812,55009.0533565708,56653963.3197173
+23,27,Sub bacia do Rio do Anil,Lagoas Oceânicas,1,2482.2064,24710.5964690385,24822130.7337075
+24,28,Sub bacia do Rio Guerenguê,Lagoas Oceânicas,1,2190.1941,27325.1703129736,21901999.7858054
+25,29,Sub bacia da Zona dos Canais,Lagoas Oceânicas,1,7208.4212,47716.7940145353,72084358.1189343
+26,30,Sub bacia do Rio da Cachoeira,Lagoas Oceânicas,1,2271.2242,25938.0934024039,22712303.0607643
+27,31,Sub bacia do Rio dos Passarinhos,Lagoas Oceânicas,1,849.0331,12786.5474702216,8490353.85516298
+28,32,Sub bacia do Rio Camorim e Caçambé,Lagoas Oceânicas,1,1175.6755,18621.1812647439,11756787.1394886
+29,33,Sub bacia da Lagoa Rodrigo de Freitas,Lagoas Oceânicas,1,2345.937,21311.514152014,23459242.8625029
+30,34,Micro bacia da Praia Vermelha,Lagoas Oceânicas,1,94.3301,8524.22260205643,943123.843844612
+31,35,Sub bacia do Rio das Pedras,Lagoas Oceânicas,1,1048.0875,15454.2854871233,10480903.3258653
+32,36,Micro bacia de Copacabana,Lagoas Oceânicas,1,495.2907,14455.5891113491,4952684.47970269
+33,37,Restinga da Barra,Lagoas Oceânicas,1,4961.5234,61931.2871903773,49614344.6972092
+34,38,Micro bacia do Rio Muzema,Lagoas Oceânicas,1,166.4239,6416.14565696312,1664243.94839727
+35,40,Micro bacia do Vidigal,Lagoas Oceânicas,1,173.6166,8287.38417641757,1735977.94478325
+36,41,Micro bacia do Rio da Barra,Lagoas Oceânicas,1,229.1711,7164.72388310091,2291717.73593779
+37,42,Sub bacia de Grumari,Lagoas Oceânicas,1,798.5092,16991.7867296124,7984841.97367731
+38,43,Micro bacia da Prainha,Lagoas Oceânicas,1,131.5907,5820.293917716,1315830.82702113
+39,44,Micro bacia da Joatinga,Lagoas Oceânicas,1,19.8113,3451.29262105145,198055.664817292
+40,45,Sub bacia dos Rios Acari/Pavuna/Meriti,Baía de Guanabara,1,13992.701,68460.3539563786,139926277.149783
+41,46,Sub bacia do Rio Irajá/Canal da Penha,Baía de Guanabara,1,3079.628,26159.8678533702,30796226.5866816
+42,47,Sub bacia do Rio Sarapuí,Baía de Guanabara,1,3849.9996,30484.5920356362,33124767.2195007
+43,48,Sub bacia do Rio Ramos,Baía de Guanabara,1,606.848,15232.8652998196,6068420.39274947
+44,49,Sub bacia do Canal do Cunha,Baía de Guanabara,1,6317.4376,45303.6309275289,63173964.7170298
+45,50,Micro bacia do Centro,Baía de Guanabara,1,995.1237,21968.3515238627,9950674.51020573
+46,51,Sub bacia do Canal do Mangue,Baía de Guanabara,1,4393.2793,31631.6254988186,43932856.2586812
+47,52,Sub bacia do Rio Carioca,Baía de Guanabara,1,700.6429,15812.7539488625,7006438.8302249
+48,53,Sub bacia de Botafogo,Baía de Guanabara,1,599.5569,13697.0944052724,5995473.73218962
+49,54,Micro bacia da Urca,Baía de Guanabara,1,161.6202,9961.94084370602,1616055.03949355
+50,55,Micro bacia da Praia de Fora,Baía de Guanabara,1,50.5688,5002.08417771783,505608.817014668
+51,103, ,Pequenas Ilhas Oceânicas,1,4.3691,941.466102271352,43680.3212173466
+52,110, ,Pequenas Ilhas Oceânicas,1,9.5387,1461.04594569194,95350.6991131869
+53,152, ,Pequenas Ilhas Oceânicas,1,9.1601,1224.29705728253,91579.2908539664
+54,25,Restinga de Marambaia,Baía de Sepetiba,1,1941.2375,25739.6663595123,19411707.4256767
+55,39,Sub bacia de São Conrado,Lagoas Oceânicas,1,834.5998,15991.7560492285,8345843.89155708

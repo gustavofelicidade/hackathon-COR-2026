@@ -1,0 +1,11 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+feed_start_date,numeric,0,0.0,1,1.0,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,20240101 (1),20240101.0,20240101.0,20240101.0,20240101.0,20240101.0,,
+feed_end_date,numeric,0,0.0,1,1.0,3,baixa,temporal,,baixo missing | tipo numeric | sinal temporal | sem variacao,20261231 (1),20261231.0,20261231.0,20261231.0,20261231.0,20261231.0,,
+feed_id,categorical,0,0.0,1,1.0,1,baixa,,,baixo missing | boa candidata a chave de join | sem variacao,SMTR-PCRJ (1),,,,,,,
+feed_version,numeric,0,0.0,1,1.0,0,baixa,,,baixo missing | tipo numeric | sem variacao,1e+226 (1),1e+226,1e+226,1e+226,1e+226,1e+226,,
+feed_publisher_name,categorical,0,0.0,1,1.0,-1,baixa,,,baixo missing | sem variacao,Secretaria Municipal de Transpor... (1),,,,,,,
+feed_publisher_url,categorical,0,0.0,1,1.0,-1,baixa,,,baixo missing | sem variacao,http://transportes.prefeitura.rio (1),,,,,,,
+feed_lang,categorical,0,0.0,1,1.0,-1,baixa,,,baixo missing | sem variacao,pt (1),,,,,,,
+default_lang,categorical,0,0.0,1,1.0,-1,baixa,,,baixo missing | sem variacao,pt (1),,,,,,,
+feed_contact_email,categorical,0,0.0,1,1.0,-1,baixa,,,baixo missing | sem variacao,erick.araujo@prefeitura.rio (1),,,,,,,
+feed_contact_url,numeric,1,100.0,0,0.0,-6,baixa,,,missing muito alto | tipo numeric | sem variacao,,,,,,,,

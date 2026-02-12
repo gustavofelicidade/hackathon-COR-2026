@@ -1,0 +1,8 @@
+column,semantic_type,missing_count,missing_pct,nunique,unique_ratio,score,priority,tags,join_hints,reasons,top_values,min,q25,median,q75,max,time_min,time_max
+agency_id,numeric,0,0.0,5,0.384615,12,alta,transport,Join GTFS: agency.txt <-> routes.txt,baixo missing | tipo numeric | sinal operacional de transporte | boa candidata a chave de join,22003 (3); 22002 (3); 22004 (3),20001.0,22002.0,22003.0,22004.0,22005.0,,
+fare_id,categorical,0,0.0,13,1.0,7,media,,,baixo missing | boa candidata a chave de join,EXEC_A_IN (1); EXEC_A_IS (1); EXEC_B_IN (1),,,,,,,
+price,numeric,0,0.0,5,0.384615,6,baixa,,,baixo missing | tipo numeric,5.0 (5); 24.85 (3); 16.6 (2),5.0,5.0,16.6,21.65,24.85,,
+payment_method,numeric,0,0.0,2,0.153846,6,baixa,,,baixo missing | tipo numeric,0 (11); 1 (2),0.0,0.0,0.0,0.0,1.0,,
+transfers,numeric,2,15.385,2,0.153846,5,baixa,,,missing moderado | tipo numeric,0.0 (7); 1.0 (4),0.0,0.0,0.0,1.0,1.0,,
+currency_type,categorical,0,0.0,1,0.076923,-1,baixa,,,baixo missing | sem variacao,BRL (13),,,,,,,
+transfer_duration,numeric,9,69.231,1,0.076923,-3,baixa,,,tipo numeric | sem variacao,10800.0 (4),10800.0,10800.0,10800.0,10800.0,10800.0,,

@@ -1,0 +1,13 @@
+{
+  "arquivo": "gtfs_rio-de-janeiro/fare_attributes.txt",
+  "linhas_analisadas": 13,
+  "colunas": 7,
+  "duplicatas_linha": 0,
+  "delimitador": ",",
+  "amostragem_aplicada": false,
+  "challenge_ii_score": 3,
+  "challenge_ii_fit": "fraco",
+  "challenge_iii_score": 1,
+  "challenge_iii_fit": "fraco",
+  "tags_detected": "transport"
+}
